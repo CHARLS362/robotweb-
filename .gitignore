@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs y registros locales de ejecución
+web/registros/logs/
+web/registros/eventos.jsonl
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.claude/
+
+# Secretos / variables de entorno
+.env
+.env.*
+ia_config.json

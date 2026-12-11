@@ -1,0 +1,243 @@
+{
+ "actualizado": 1797023315.7671137,
+ "joints": [
+  {
+   "ms": 8.0,
+   "buenos": 0,
+   "movs": 74,
+   "subidas": 5,
+   "bajadas": 0
+  },
+  {
+   "ms": 16.0,
+   "buenos": 0,
+   "movs": 31,
+   "subidas": 2,
+   "bajadas": 3
+  },
+  {
+   "ms": 17.0,
+   "buenos": 0,
+   "movs": 41,
+   "subidas": 6,
+   "bajadas": 1
+  },
+  {
+   "ms": 10.0,
+   "buenos": 0,
+   "movs": 26,
+   "subidas": 2,
+   "bajadas": 0
+  },
+  {
+   "ms": 7.0,
+   "buenos": 0,
+   "movs": 43,
+   "subidas": 1,
+   "bajadas": 0
+  },
+  {
+   "ms": 10.0,
+   "buenos": 0,
+   "movs": 48,
+   "subidas": 4,
+   "bajadas": 1
+  }
+ ],
+ "vRef": 4906,
+ "historial": [
+  {
+   "t": 1797003129.713,
+   "servo": 1,
+   "de": 18.0,
+   "a": 16.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797003137.631,
+   "servo": 2,
+   "de": 14.0,
+   "a": 19.0,
+   "motivo": "el voltaje cayó 395 mV"
+  },
+  {
+   "t": 1797003139.174,
+   "servo": 2,
+   "de": 19.0,
+   "a": 26.0,
+   "motivo": "el voltaje cayó 395 mV"
+  },
+  {
+   "t": 1797003140.894,
+   "servo": 2,
+   "de": 26.0,
+   "a": 35.0,
+   "motivo": "el voltaje cayó 377 mV"
+  },
+  {
+   "t": 1797003143.262,
+   "servo": 2,
+   "de": 35.0,
+   "a": 47.0,
+   "motivo": "el voltaje cayó 377 mV"
+  },
+  {
+   "t": 1797003145.11,
+   "servo": 2,
+   "de": 47.0,
+   "a": 60.0,
+   "motivo": "el voltaje cayó 377 mV"
+  },
+  {
+   "t": 1797003153.733,
+   "servo": 3,
+   "de": 10.0,
+   "a": 14.0,
+   "motivo": "el voltaje cayó 358 mV"
+  },
+  {
+   "t": 1797003657.072,
+   "servo": 1,
+   "de": 16.0,
+   "a": 22.0,
+   "motivo": "el voltaje cayó 362 mV"
+  },
+  {
+   "t": 1797003657.073,
+   "servo": 3,
+   "de": 14.0,
+   "a": 19.0,
+   "motivo": "el voltaje cayó 362 mV"
+  },
+  {
+   "t": 1797003701.094,
+   "servo": 1,
+   "de": 22.0,
+   "a": 30.0,
+   "motivo": "el voltaje cayó 344 mV"
+  },
+  {
+   "t": 1797003704.229,
+   "servo": 0,
+   "de": 8.0,
+   "a": 11.0,
+   "motivo": "el voltaje cayó 344 mV"
+  },
+  {
+   "t": 1797003741.221,
+   "servo": 1,
+   "de": 30.0,
+   "a": 27.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797004612.397,
+   "servo": 5,
+   "de": 7.0,
+   "a": 12.0,
+   "motivo": "el Nano se reinició o dejó de responder"
+  },
+  {
+   "t": 1797004620.0,
+   "servo": 0,
+   "de": 11.0,
+   "a": 19.0,
+   "motivo": "el Nano se reinició o dejó de responder"
+  },
+  {
+   "t": 1797004675.654,
+   "servo": 0,
+   "de": 19.0,
+   "a": 26.0,
+   "motivo": "el voltaje cayó 409 mV"
+  },
+  {
+   "t": 1797004682.977,
+   "servo": 5,
+   "de": 12.0,
+   "a": 20.0,
+   "motivo": "el Nano se reinició o dejó de responder"
+  },
+  {
+   "t": 1797004691.817,
+   "servo": 5,
+   "de": 20.0,
+   "a": 33.0,
+   "motivo": "el Nano se reinició o dejó de responder"
+  },
+  {
+   "t": 1797004737.777,
+   "servo": 0,
+   "de": 26.0,
+   "a": 43.0,
+   "motivo": "el Nano se reinició o dejó de responder"
+  },
+  {
+   "t": 1797004791.968,
+   "servo": 0,
+   "de": 43.0,
+   "a": 60.0,
+   "motivo": "el Nano tuvo que frenar (4.42 V)"
+  },
+  {
+   "t": 1797004875.87,
+   "servo": 5,
+   "de": 33.0,
+   "a": 30.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797005204.217,
+   "servo": 0,
+   "de": 0.0,
+   "a": 0.0,
+   "motivo": "nuevo orden de cables: aprendizaje reiniciado"
+  },
+  {
+   "t": 1797023058.011,
+   "servo": 5,
+   "de": 7.0,
+   "a": 10.0,
+   "motivo": "el voltaje cayó 348 mV"
+  },
+  {
+   "t": 1797023141.218,
+   "servo": 4,
+   "de": 7.0,
+   "a": 10.0,
+   "motivo": "el voltaje cayó 345 mV"
+  },
+  {
+   "t": 1797023145.067,
+   "servo": 4,
+   "de": 10.0,
+   "a": 7.0,
+   "motivo": "el voltaje cae igual aunque vaya despacio"
+  },
+  {
+   "t": 1797023155.957,
+   "servo": 2,
+   "de": 14.0,
+   "a": 19.0,
+   "motivo": "el voltaje cayó 307 mV"
+  },
+  {
+   "t": 1797023239.975,
+   "servo": 2,
+   "de": 19.0,
+   "a": 17.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797023270.698,
+   "servo": 1,
+   "de": 18.0,
+   "a": 16.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  }
+ ],
+ "ia": {
+  "resumen": "El brazo está reduciendo su velocidad automáticamente en el hombro y el codo para evitar que el sistema se apague por falta de energía. Actualmente, el robot prioriza la estabilidad sobre la rapidez debido a que los motores comparten alimentación con el controlador. Se recomienda encarecidamente instalar una fuente de alimentación independiente para los servos para recuperar la agilidad original.",
+  "t": 1797003713.892
+ }
+}

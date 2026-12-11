@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brazo 24G6 — control</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div>
+        <h1>Brazo 24G6</h1>
+        <p class="subtitle">Seis servos de 25 kg, Arduino Nano. Conecta por USB o Bluetooth, o prueba sin brazo en simulación.</p>
+      </div>
+    </div>
+
+    <div class="connection-bar">
+      <div class="status-pill" id="statusPill">
+        <span class="status-led" id="statusLed"></span>
+        <span id="statusText">Desconectado</span>
+      </div>
+
+      <select id="baudSelect" title="Velocidad en baudios">
+        <option value="9600" selected>9600 bps</option>
+        <option value="115200">115200 bps</option>
+      </select>
+
+      <button class="btn btn-primary" id="btnConnect">Conectar</button>
+      <button class="btn btn-secondary" id="btnSimMode">Simular</button>
+      <button class="btn btn-warning" id="btnHome" title="Brazo recto y vertical (B=C=D=90°)">Home</button>
+      <button class="btn btn-secondary" id="btnPark" title="Plegar en la pose de montaje (B=C=D=0°) antes de apagar">Plegar</button>
+      <button class="btn btn-danger" id="btnStop" title="Parada inmediata (tecla Espacio)">Parar</button>
+      <button class="btn-link" id="btnViewToggle" type="button">Modo avanzado</button>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <!-- Columna Izquierda: Control de Alta Precisión -->
+    <section class="panel control-panel">
+      <div class="panel-header">
+        <div class="tabs" id="leftTabs">
+          <button class="tab-btn active" data-tab="tab-joints">Por articulación</button>
+          <button class="tab-btn" data-tab="tab-cartesian">Por coordenadas</button>
+          <button class="tab-btn" data-tab="tab-cal">Calibración</button>
+        </div>
+        <div class="speed-box">
+          <label for="speedSlider" title="Milisegundos por grado: menor = más rápido">Vel: <strong id="speedLabel">15 ms/°</strong></label>
+          <input type="range" id="speedSlider" min="3" max="50" value="15" />
+        </div>
+      </div>
+
+      <!-- Pestaña 1: Control Articular -->
+      <div class="tab-content active" id="tab-joints">
+        <div class="axes-list" id="axesList"></div>
+      </div>
+
+      <!-- Pestaña 2: Control Cartesiano XYZ (IK) -->
+      <div class="tab-content" id="tab-cartesian">
+        <div class="ik-box">
+          <p class="hint-text">Controla la punta de la pinza en milímetros reales usando <strong>Cinemática Inversa (IK)</strong>.</p>
+          <div id="cartesianControls"></div>
+          <div class="ik-actions">
+            <label class="loop-toggle">
+              <input type="checkbox" id="smoothPathCheck" checked />
+              <span>Trayectoria S-Curve (recta suave)</span>
+            </label>
+            <button class="btn btn-primary" id="btnApplyIK">Mover a (X, Y, Z)</button>
+          </div>
+          <div class="ik-error" id="ikErrorMsg"></div>
+        </div>
+      </div>
+
+      <!-- Pestaña 3: Calibración de Servos (EEPROM) -->
+      <div class="tab-content" id="tab-cal">
+        <div class="cal-box">
+          <p class="hint-text">Ajusta el offset físico de cada servo (<strong>-20° a +20°</strong>) para que 90° sea exactamente recto. Se guarda en la <strong>EEPROM</strong> del Arduino.</p>
+          <div class="cal-actions-top">
+            <button class="btn btn-warning" id="btnAutoCenterCal">Poner todo a 90°</button>
+            <button class="btn btn-secondary" id="btnResetCal">Offsets a 0°</button>
+          </div>
+          <div id="calList" class="cal-list"></div>
+
+          <h3 class="section-title">Límites por eje (EEPROM)</h3>
+          <p class="hint-text">Ajusta el recorrido seguro de cada servo según tu montaje. Para la pinza, pon como <strong>mín/máx</strong> los ángulos de cerrada/abierta en los que todavía no fuerza.</p>
+          <div id="limList" class="cal-list"></div>
+
+          <h3 class="section-title">Geometría del brazo</h3>
+          <p class="hint-text">Mide con una regla de eje a eje. El kit se ensambla con todos los servos a <strong>0°</strong> (brazo plegado en "C"); con <strong>B=C=D=90°</strong> el brazo queda recto y vertical. Usa <em>Probar: brazo vertical</em> para comprobarlo en tu brazo.</p>
+          <div id="geoForm"></div>
+        </div>
+      </div>
+
+      <div class="keyboard-hint">
+        <strong>Teclado</strong>
+        <span><code>Q/A</code> Base</span>
+        <span><code>W/S</code> Hombro</span>
+        <span><code>E/D</code> Codo</span>
+        <span><code>R/F</code> Muñeca</span>
+        <span><code>T/G</code> Giro de pinza</span>
+        <span><code>Y/H</code> Pinza</span>
+        <span><code>Espacio</code> Parar</span>
+      </div>
+    </section>
+
+    <!-- Columna Central: Gemelo Visual Dual + Telemetría + Consola -->
+    <section class="panel visual-panel">
+      <div class="panel-header">
+        <h2>Lo que ve el brazo</h2>
+        <span class="cam-chip" id="camChip" data-state="off" role="status"><span class="cam-dot"></span><span id="camChipText">Cámara apagada</span></span>
+      </div>
+
+      <div class="vision-canvas-wrap">
+        <video id="camVideo" autoplay playsinline muted hidden></video>
+        <img id="ipCamImg" alt="" hidden />
+        <canvas id="visionCanvas" width="640" height="360" aria-label="Imagen en vivo de la cámara del celular con las piezas detectadas"></canvas>
+      </div>
+      <div class="vision-readout" id="visionReadout" aria-live="polite">Enciende la cámara para que el brazo vea la mesa.</div>
+      <div class="object-list" id="objectList"></div>
+
+      <div class="panel-header sub-header">
+        <h2>Vista del brazo</h2>
+        <span class="badge-outline" id="modeBadge">Sin conexión</span>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="armCanvas" width="560" height="403"></canvas>
+      </div>
+
+      <div class="fk-banner" id="fkBanner">
+        <span>X: <strong id="fkX">0</strong> mm</span>
+        <span>Y: <strong id="fkY">0</strong> mm</span>
+        <span>Z: <strong id="fkZ">0</strong> mm</span>
+        <span>Pitch: <strong id="fkPitch">0</strong>°</span>
+      </div>
+
+      <div class="load-box">
+        <div class="load-head"><span>Esfuerzo de los servos (par por el peso)</span><span class="hint-text">la raya marca el máximo permitido</span></div>
+        <div class="load-meter" id="loadMeter"></div>
+      </div>
+
+      <div class="telemetry-grid" id="telemetryGrid"></div>
+
+      <div class="console-box">
+        <div class="console-header">
+          <span>Monitor serie</span>
+          <button class="btn-mini" id="btnClearLog">Limpiar</button>
+        </div>
+        <div class="console-log" id="consoleLog"></div>
+      </div>
+    </section>
+
+    <!-- Modo simple: pasos guiados junto a la cámara -->
+    <aside class="panel op-panel" id="opPanel" aria-label="Pasos para operar el brazo">
+      <div id="opBody" aria-live="polite"></div>
+      <section class="ai-box" aria-label="Asistente con IA">
+        <div class="ai-head">
+          <h3>Asistente</h3>
+          <button class="btn-link" id="aiBtnNew" type="button">Conversación nueva</button>
+        </div>
+        <div class="ai-log" id="aiLog" aria-live="polite"></div>
+        <form class="ai-form" id="aiForm" autocomplete="off">
+          <input type="text" id="aiInput" placeholder="Dile qué hacer…" aria-label="Orden para el brazo" />
+          <button type="button" class="btn btn-secondary ai-mic" id="aiMic" aria-label="Hablar" aria-pressed="false" title="Hablar">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-2.08A7 7 0 0 0 19 12h-2Z"/></svg>
+          </button>
+          <button class="btn btn-primary" id="aiSend" type="submit">Enviar</button>
+        </form>
+        <label class="op-field"><input type="checkbox" id="aiSpeak" /> Leer las respuestas en voz alta</label>
+        <details class="ai-config" id="aiConfig">
+          <summary>Configurar IA</summary>
+          <form id="aiCfgForm" class="ai-cfg">
+            <label>Proveedor
+              <select id="aiProvider">
+                <option value="gemini">Google Gemini</option>
+                <option value="openai">Compatible con OpenAI (OpenAI, Groq, OpenRouter, Ollama…)</option>
+              </select>
+            </label>
+            <label id="aiBaseRow" hidden>URL de la API <input type="text" id="aiBaseUrl" placeholder="https://api.openai.com/v1" /></label>
+            <label>Modelo <input type="text" id="aiModel" list="aiModelList" /></label>
+            <datalist id="aiModelList"></datalist>
+            <label>Clave de API <input type="password" id="aiKey" autocomplete="off" /></label>
+            <p class="op-note">La clave se guarda solo en este PC (carpeta de usuario, fuera de la web) y nunca se envía al navegador. Gemini: consíguela en Google AI Studio.</p>
+            <div class="op-actions">
+              <button class="btn btn-primary btn-small" type="submit">Guardar y probar</button>
+              <button class="btn btn-secondary btn-small" type="button" id="aiBtnModels">Ver modelos</button>
+              <button class="btn btn-secondary btn-small" type="button" id="aiBtnClearKey" hidden>Borrar clave</button>
+            </div>
+            <p class="op-note" id="aiCfgStatus" role="status"></p>
+          </form>
+        </details>
+      </section>
+    </aside>
+
+    <!-- Columna Derecha: Automatización, Apilado y Visión por Cámara -->
+    <section class="panel auto-panel">
+      <div class="panel-header">
+        <div class="tabs" id="rightTabs">
+          <button class="tab-btn active" data-tab="tab-seq">Secuencias</button>
+          <button class="tab-btn" data-tab="tab-stack">Apilar</button>
+          <button class="tab-btn" data-tab="tab-vision">Cámara</button>
+          <button class="tab-btn" data-tab="tab-auto">Automático</button>
+        </div>
+      </div>
+
+      <!-- Pestaña Secuencias -->
+      <div class="tab-content active" id="tab-seq">
+        <div class="seq-top-bar">
+          <select id="presetSelect">
+            <option value="">Cargar rutina de ejemplo...</option>
+            <option value="home">Posición Inicial (Home)</option>
+            <option value="pick_place">Pick & Place (Recoger y Soltar)</option>
+            <option value="wave">Saludo de Demostración</option>
+          </select>
+        </div>
+
+        <div class="step-creator">
+          <input type="text" id="stepNameInput" placeholder="Nombre del paso (ej. Bajar pinza)" />
+          <div class="step-creator-row">
+            <label>Pausa (ms):
+              <input type="number" id="stepDelayInput" value="400" min="0" max="30000" step="100" />
+            </label>
+            <button class="btn btn-primary" id="btnAddStep">Guardar postura actual</button>
+          </div>
+        </div>
+
+        <div class="sequence-controls">
+          <button class="btn btn-success" id="btnRunSeq">Ejecutar</button>
+          <button class="btn btn-secondary" id="btnPauseSeq" disabled>Pausar</button>
+          <button class="btn btn-danger" id="btnStopSeq" disabled>Detener</button>
+          <label class="loop-toggle">
+            <input type="checkbox" id="loopCheckbox" />
+            <span>Bucle</span>
+          </label>
+        </div>
+
+        <div class="progress-bar-wrap">
+          <div class="progress-bar" id="seqProgressBar"></div>
+        </div>
+        <div class="seq-status" id="seqStatusText">0 pasos en la rutina</div>
+
+        <div class="steps-list" id="stepsList"></div>
+
+        <div class="io-actions">
+          <button class="btn btn-secondary" id="btnExportJson">Exportar</button>
+          <label class="btn btn-secondary file-btn">
+            Importar
+            <input type="file" id="importJsonInput" accept=".json" hidden />
+          </label>
+          <button class="btn btn-outline-danger" id="btnClearSeq">Vaciar</button>
+        </div>
+      </div>
+
+      <!-- Pestaña Apilar / Desapilar -->
+      <div class="tab-content" id="tab-stack">
+        <div class="stack-form">
+          <p class="hint-text">Genera y ejecuta automáticamente ciclos de <strong>Apilado</strong> o <strong>Desapilado</strong> calculando la Cinemática Inversa por nivel.</p>
+          <div class="form-grid-2">
+            <label>Modo
+              <select id="stkMode">
+                <option value="stack">Apilar (Origen → Torre)</option>
+                <option value="unstack">Desapilar (Torre → Destino)</option>
+              </select>
+            </label>
+            <label>Cantidad de piezas
+              <input type="number" id="stkCount" value="3" min="1" max="8" />
+            </label>
+            <label>Origen X (mm)
+              <input type="number" id="stkSrcX" value="-80" />
+            </label>
+            <label>Origen Y (mm)
+              <input type="number" id="stkSrcY" value="150" />
+            </label>
+            <label>Destino X (mm)
+              <input type="number" id="stkDstX" value="80" />
+            </label>
+            <label>Destino Y (mm)
+              <input type="number" id="stkDstY" value="150" />
+            </label>
+            <label>Altura mesa Z (mm)
+              <input type="number" id="stkZBase" value="25" />
+            </label>
+            <label>Altura pieza (mm)
+              <input type="number" id="stkObjH" value="22" />
+            </label>
+            <label>Z Segura (mm)
+              <input type="number" id="stkZSafe" value="80" title="Con la pinza hacia abajo el brazo 24G6 alcanza ~80-90 mm de altura a 170 mm de la base" />
+            </label>
+            <label>Ángulo Pitch (°)
+              <input type="number" id="stkPitch" value="-85" min="-90" max="0" />
+            </label>
+            <label>Pinza Abierta (°)
+              <input type="number" id="stkGripOpen" value="110" />
+            </label>
+            <label>Pinza Cerrada (°)
+              <input type="number" id="stkGripClose" value="30" />
+            </label>
+          </div>
+          <div class="stack-actions">
+            <button class="btn btn-primary" id="btnGenStack">Generar rutina</button>
+            <button class="btn btn-success" id="btnRunStack">Generar y ejecutar</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pestaña Cámara: los ojos del brazo -->
+      <div class="tab-content" id="tab-vision">
+        <div class="vision-controls">
+          <div class="vision-ip-row">
+            <label class="cam-field">Celular con DroidCam: IP<input type="text" id="droidIp" value="192.168.100.56" inputmode="decimal" /></label>
+            <label class="cam-field cam-port">Puerto<input type="number" id="droidPort" value="4747" min="1" max="65535" /></label>
+            <button class="btn btn-primary" id="btnDroidCam">Conectar</button>
+            <button class="btn btn-secondary" id="btnDroidFind" title="Busca el celular en la red si su IP cambió">Buscar el celular</button>
+          </div>
+          <p class="hint-text" id="droidHint">La cámara del celular se conecta sola al abrir la web. El celular y el PC deben estar en la misma red Wi-Fi.</p>
+
+          <div class="vision-source-row">
+            <select id="camSelect"><option value="">Cámara del PC (USB o DroidCam Client)…</option></select>
+            <button class="btn btn-secondary" id="btnStartCam">Usar cámara del PC</button>
+            <button class="btn btn-secondary" id="btnSimCam">Simulada</button>
+            <button class="btn btn-outline-danger" id="btnCamOff">Apagar</button>
+          </div>
+
+          <div class="vision-step">
+            <h3>1. Calibra la mesa</h3>
+            <p class="hint-text">Pon una hoja de 16 × 10 cm delante del brazo, de 11 a 21 cm de la base, y marca sus 4 esquinas en la imagen. Con el celular encima de la mesa, mirando hacia abajo, la medida es más precisa.</p>
+            <div class="vision-cal-bar">
+              <button class="btn btn-warning" id="btnCalHomography">Marcar las 4 esquinas</button>
+              <span id="homographyStatus" class="badge-outline">Sin calibrar</span>
+            </div>
+          </div>
+
+          <div class="vision-step">
+            <h3>2. Elige la pieza</h3>
+            <div class="color-bar">
+              <button class="color-chip" data-target="rojo" style="background:#dc2d2d" title="Rojo" aria-label="Rojo" aria-pressed="true"></button>
+              <button class="color-chip" data-target="verde" style="background:#28af4b" title="Verde" aria-label="Verde" aria-pressed="false"></button>
+              <button class="color-chip" data-target="azul" style="background:#2d73e6" title="Azul" aria-label="Azul" aria-pressed="false"></button>
+              <button class="color-chip" data-target="amarillo" style="background:#e6be28" title="Amarillo" aria-label="Amarillo" aria-pressed="false"></button>
+              <span class="swatch-preview" id="targetColorSwatch" title="Color elegido"></span>
+              <label>Tolerancia <input type="range" id="colorTolSlider" min="15" max="90" value="42" style="width:80px" /></label>
+            </div>
+            <p class="hint-text">O haz clic sobre una pieza en la imagen para enseñarle su color.</p>
+          </div>
+
+          <div class="vision-step">
+            <h3>3. Actúa</h3>
+            <label class="loop-toggle"><input type="checkbox" id="observeCheck" checked /><span>Levantar el brazo antes de medir, para que no tape la mesa</span></label>
+            <div class="vision-auto-bar">
+              <button class="btn btn-secondary" id="btnMeasure">Medir posición</button>
+              <button class="btn btn-secondary" id="btnGoAbove">Ir encima de la pieza</button>
+              <button class="btn btn-secondary" id="btnVisualServo">Seguir pieza</button>
+              <button class="btn btn-success" id="btnAutoPickStack">Recoger y apilar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pestaña Automático: el brazo analiza la mesa y trabaja solo -->
+      <div class="tab-content" id="tab-auto">
+        <div class="auto-head">
+          <div class="auto-phase" id="autoPhase" data-state="idle" role="status" aria-live="polite">
+            <strong id="autoPhaseTitle">En espera</strong>
+            <span id="autoPhaseDetail"></span>
+          </div>
+          <div class="auto-actions">
+            <button class="btn btn-success" id="btnAutoStart">Iniciar</button>
+            <button class="btn btn-danger" id="btnAutoStop" disabled>Detener</button>
+          </div>
+        </div>
+        <ol class="auto-steps" id="autoSteps"></ol>
+        <div class="auto-stats" id="autoStats"></div>
+
+        <form class="vision-step" id="autoForm" onsubmit="return false">
+          <h3>Tarea</h3>
+          <div class="auto-mode">
+            <label class="loop-toggle"><input type="radio" name="autoMode" value="sort" /><span>Clasificar por color</span></label>
+            <label class="loop-toggle"><input type="radio" name="autoMode" value="stack" /><span>Apilar en una torre (destino de la pestaña Apilar)</span></label>
+            <label class="loop-toggle"><input type="checkbox" id="autoContinuous" /><span>Seguir vigilando la mesa al terminar</span></label>
+          </div>
+          <div class="bin-head"><span></span><span></span><span>Pieza</span><span>Destino X</span><span>Destino Y</span></div>
+          <div class="bin-table" id="autoBins"></div>
+          <p class="hint-text">Coordenadas en mm desde el centro de la base: X a la derecha, Y hacia delante. Los destinos deben quedar dentro de la imagen para que la cámara verifique.</p>
+        </form>
+
+        <div class="vision-step" id="gripForm">
+          <h3>Pinza</h3>
+          <div class="form-grid-2">
+            <label>F con mordazas cerradas (°)<input type="number" data-grip="closedDeg" step="1" /></label>
+            <label>F con pinza abierta (°)<input type="number" data-grip="openDeg" step="1" /></label>
+            <label>Apertura máxima (mm)<input type="number" data-grip="maxMm" step="1" /></label>
+            <label>Presión: cierre bajo el ancho (mm)<input type="number" data-grip="squeezeMm" step="0.5" /></label>
+            <label>Holgura al bajar (mm)<input type="number" data-grip="clearanceMm" step="1" /></label>
+            <label>Corrección del giro E (°)<input type="number" data-grip="rollOffset" step="1" /></label>
+            <label>Sentido del giro E
+              <select data-grip="rollSign"><option value="1">Normal</option><option value="-1">Invertido</option></select>
+            </label>
+          </div>
+          <div class="grip-test">
+            <label class="cam-field">Probar apertura (mm)<input type="number" id="gripTestMm" value="20" step="1" /></label>
+            <button class="btn btn-secondary" id="btnGripTest">Abrir a esa medida</button>
+            <button class="btn btn-secondary" id="btnSimReset">Recolocar piezas simuladas</button>
+          </div>
+        </div>
+
+        <div class="vision-step">
+          <h3>Protección del brazo</h3>
+          <p class="hint-text">El modo automático rechaza cualquier postura que pase estos límites. Los pesos vienen estimados del kit: pésalos si puedes.</p>
+          <div class="form-grid-2">
+            <label>Par del servo (kg·cm)<input type="number" data-protect="servoKgCm" step="1" min="1" /></label>
+            <label>Par sostenido máximo (%)<input type="number" data-protect="maxUsePct" step="5" min="10" max="90" /></label>
+            <label>Peso máximo de la pieza (g)<input type="number" data-protect="payloadG" step="5" min="0" /></label>
+            <label>Margen con los topes (°)<input type="number" data-protect="jointMarginDeg" step="1" min="0" /></label>
+            <label>Velocidad con carga (ms/° mínimo)<input type="number" data-protect="carryMinMsPerDeg" step="1" min="3" /></label>
+            <label>Altura mínima de codo y muñeca (mm)<input type="number" data-protect="minClearMm" step="1" min="0" /></label>
+            <label>Peso brazo grande (g)<input type="number" data-protect="massL1g" step="5" min="0" /></label>
+            <label>Peso antebrazo con servos (g)<input type="number" data-protect="massL2g" step="5" min="0" /></label>
+            <label>Peso pinza con servos (g)<input type="number" data-protect="massWristg" step="5" min="0" /></label>
+            <label>Descanso cada (piezas)<input type="number" data-protect="restEvery" step="1" min="0" /></label>
+            <label>Duración del descanso (s)<input type="number" data-protect="restSec" step="5" min="0" /></label>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="kinematics.js"></script>
+  <script src="app.js"></script>
+  <script src="vision.js"></script>
+  <script src="protection.js"></script>
+  <script src="autonomy.js"></script>
+  <script src="operar.js"></script>
+  <script src="learn.js"></script>
+  <script src="salud.js"></script>
+  <script src="mando.js"></script>
+  <script src="calibracion.js"></script>
+  <script src="autoajuste.js"></script>
+  <script src="diagnostico.js"></script>
+  <script src="ceros.js"></script>
+  <script src="ai.js"></script>
+  <script src="mapa.js"></script>
+</body>
+</html>
