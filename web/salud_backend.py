@@ -35,6 +35,7 @@ TIPOS = {
     "sesion": "Resumen de uso de una sesión",
     "ajuste": "Autoajuste de velocidad de un motor",
     "diagnostico": "Diagnóstico de un motor que no responde",
+    "vista": "Lo que vio la cámara",
 }
 AJUSTE = DIR / "autoajuste.json"   # lo que el brazo aprendió solo (velocidad segura de cada motor)
 CAMPOS = ("t", "tipo", "servo", "angulos", "destino", "valor", "detalle", "vmin", "datos")
@@ -99,15 +100,33 @@ def add_events(batch):
     evs = [_clean(e) for e in batch]
     with _lock:
         DIR.mkdir(exist_ok=True)
+        # La web reenvía un lote si la respuesta falla: un evento idéntico a uno ya guardado
+        # (mismo instante, tipo, motor y detalle) no se vuelve a escribir.
+        known = {_ev_key(e) for e in load_events()[-3000:]}
+        nuevos = []
+        for e in evs:
+            k = _ev_key(e)
+            if k not in known:
+                known.add(k)
+                nuevos.append(e)
         with EVENTS.open("a", encoding="utf-8") as f:
-            for e in evs:
+            for e in nuevos:
                 f.write(json.dumps(e, ensure_ascii=False) + "\n")
         all_ev = load_events()
         if len(all_ev) > MAX_EVENTS:
             all_ev = all_ev[-MAX_EVENTS:]
             EVENTS.write_text("".join(json.dumps(e, ensure_ascii=False) + "\n" for e in all_ev), encoding="utf-8")
-        write_report(all_ev)
-    return {"guardados": len(evs), "total": len(all_ev)}
+    # El informe es secundario: si falla, los eventos ya quedaron guardados y la web no debe reenviarlos.
+    try:
+        with _lock:
+            write_report(all_ev)
+    except Exception as exc:  # noqa: BLE001
+        print(f"[salud] no se pudo rehacer el informe: {exc!r}")
+    return {"guardados": len(nuevos), "repetidos": len(evs) - len(nuevos), "total": len(all_ev)}
+
+
+def _ev_key(e):
+    return (round(float(e.get("t", 0)), 3), e.get("tipo"), e.get("servo"), e.get("detalle"))
 
 
 def clear_events():
@@ -143,6 +162,36 @@ def append_log(lines):
         for old in files[:-LOG_DAYS]:
             old.unlink(missing_ok=True)
     return {"guardadas": sum(len(r) for r in byday.values())}
+
+
+VISTAS = DIR / "vistas"            # fotos de la cámara guardadas cuando pasa algo
+MAX_VISTAS = 300
+
+
+def save_vista(data):
+    """Guarda una foto JPEG (base64) de la cámara con una nota; conserva las MAX_VISTAS más recientes."""
+    import base64
+    import re
+    img = str((data or {}).get("image") or "")
+    if img.startswith("data:"):
+        img = img.split(",", 1)[-1]
+    if not img or len(img) > 3_000_000:
+        raise SaludError("Falta la imagen o es demasiado grande.")
+    try:
+        raw = base64.b64decode(img, validate=True)
+    except ValueError:
+        raise SaludError("La imagen no es válida.")
+    if raw[:2] != b"\xff\xd8":
+        raise SaludError("La imagen debe ser JPEG.")
+    nota = re.sub(r"[^\w\-]+", "_", str((data or {}).get("nota") or "vista"))[:40].strip("_") or "vista"
+    with _lock:
+        VISTAS.mkdir(parents=True, exist_ok=True)
+        name = time.strftime("%Y-%m-%d_%H%M%S") + f"_{nota}.jpg"
+        (VISTAS / name).write_bytes(raw)
+        files = sorted(VISTAS.glob("*.jpg"))
+        for old in files[:-MAX_VISTAS]:
+            old.unlink(missing_ok=True)
+    return {"archivo": f"registros/vistas/{name}"}
 
 
 def load_ajuste():
@@ -250,7 +299,7 @@ def build_report(evs):
     lines += [f"**Periodo:** {_fmt_t(evs[0]['t'])} a {_fmt_t(evs[-1]['t'])} · **{len(evs)} eventos**", "",
               "## Resumen por tipo", "", "| Evento | Veces |", "| :-- | --: |"]
     for k, n in tipos.most_common():
-        lines.append(f"| {TIPOS[k]} | {n} |")
+        lines.append(f"| {TIPOS.get(k, k)} | {n} |")
     lines.append("")
 
     # Por servo
@@ -320,6 +369,15 @@ def build_report(evs):
         lines += ["## Diagnósticos de motores", "", "| Fecha | Motor | Resultado |", "| :-- | :-- | :-- |"]
         lines += [f"| {_fmt_t(e['t'])} | {SERVOS[e['servo']]} | {(e.get('detalle') or '').replace('|', '/')} |" for e in diags[-10:][::-1]]
         lines.append("")
+    vistas = [e for e in evs if e["tipo"] == "vista"]
+    if vistas:
+        lines += ["## Lo que vio la cámara", "",
+                  "La web compara cada movimiento ordenado con lo que cambia en la imagen y revisa la vista "
+                  "(luz, nitidez, si la cámara se movió).", "",
+                  "| Fecha | Motor | Observación |", "| :-- | :-- | :-- |"]
+        lines += [f"| {_fmt_t(e['t'])} | {SERVOS[e['servo']] if 'servo' in e else '—'} | "
+                  f"{(e.get('detalle') or '').replace('|', '/')} |" for e in vistas[-12:][::-1]]
+        lines.append("")
     lines += _ajuste_section()
     lines += _usage(evs)
     lines += _updates(evs, tipos, por_servo)
@@ -335,7 +393,7 @@ def build_report(evs):
         else:
             val_s = "—"
         det = (e.get("detalle") or "").replace("|", "/")
-        lines.append(f"| {_fmt_t(e['t'])} | {TIPOS[e['tipo']]} | {servo} | {val_s} | {det} |")
+        lines.append(f"| {_fmt_t(e['t'])} | {TIPOS.get(e['tipo'], e['tipo'])} | {servo} | {val_s} | {det} |")
     lines.append("")
     return "\n".join(lines)
 

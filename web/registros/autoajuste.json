@@ -1,50 +1,50 @@
 {
- "actualizado": 1797023315.7671137,
+ "actualizado": 1797377631.4104402,
  "joints": [
   {
-   "ms": 8.0,
-   "buenos": 0,
-   "movs": 74,
-   "subidas": 5,
-   "bajadas": 0
+   "ms": 29.0,
+   "buenos": 2,
+   "movs": 116,
+   "subidas": 8,
+   "bajadas": 4
   },
   {
-   "ms": 16.0,
-   "buenos": 0,
-   "movs": 31,
-   "subidas": 2,
-   "bajadas": 3
+   "ms": 54.0,
+   "buenos": 3,
+   "movs": 65,
+   "subidas": 7,
+   "bajadas": 5
   },
   {
-   "ms": 17.0,
+   "ms": 32.0,
    "buenos": 0,
-   "movs": 41,
+   "movs": 80,
+   "subidas": 12,
+   "bajadas": 2
+  },
+  {
+   "ms": 26.0,
+   "buenos": 3,
+   "movs": 76,
    "subidas": 6,
-   "bajadas": 1
+   "bajadas": 5
   },
   {
-   "ms": 10.0,
+   "ms": 60.0,
    "buenos": 0,
-   "movs": 26,
-   "subidas": 2,
+   "movs": 87,
+   "subidas": 9,
    "bajadas": 0
   },
   {
-   "ms": 7.0,
+   "ms": 24.0,
    "buenos": 0,
-   "movs": 43,
-   "subidas": 1,
-   "bajadas": 0
-  },
-  {
-   "ms": 10.0,
-   "buenos": 0,
-   "movs": 48,
-   "subidas": 4,
+   "movs": 72,
+   "subidas": 8,
    "bajadas": 1
   }
  ],
- "vRef": 4906,
+ "vRef": 4940,
  "historial": [
   {
    "t": 1797003129.713,
@@ -234,10 +234,346 @@
    "de": 18.0,
    "a": 16.0,
    "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797023461.151,
+   "servo": 1,
+   "de": 16.0,
+   "a": 22.0,
+   "motivo": "el voltaje cayó 340 mV"
+  },
+  {
+   "t": 1797023461.152,
+   "servo": 2,
+   "de": 17.0,
+   "a": 23.0,
+   "motivo": "el voltaje cayó 340 mV"
+  },
+  {
+   "t": 1797023465.391,
+   "servo": 2,
+   "de": 23.0,
+   "a": 17.0,
+   "motivo": "el voltaje cae igual aunque vaya despacio"
+  },
+  {
+   "t": 1797023466.452,
+   "servo": 3,
+   "de": 10.0,
+   "a": 14.0,
+   "motivo": "el voltaje cayó 303 mV"
+  },
+  {
+   "t": 1797023470.642,
+   "servo": 5,
+   "de": 10.0,
+   "a": 7.0,
+   "motivo": "el voltaje cae igual aunque vaya despacio"
+  },
+  {
+   "t": 1797023765.289,
+   "servo": 0,
+   "de": 8.0,
+   "a": 20.0,
+   "motivo": "propuesta de la IA"
+  },
+  {
+   "t": 1797023765.289,
+   "servo": 1,
+   "de": 22.0,
+   "a": 26.0,
+   "motivo": "propuesta de la IA"
+  },
+  {
+   "t": 1797023765.289,
+   "servo": 2,
+   "de": 17.0,
+   "a": 20.0,
+   "motivo": "propuesta de la IA"
+  },
+  {
+   "t": 1797023765.29,
+   "servo": 3,
+   "de": 14.0,
+   "a": 16.0,
+   "motivo": "propuesta de la IA"
+  },
+  {
+   "t": 1797023765.29,
+   "servo": 4,
+   "de": 7.0,
+   "a": 10.0,
+   "motivo": "propuesta de la IA"
+  },
+  {
+   "t": 1797023765.29,
+   "servo": 5,
+   "de": 7.0,
+   "a": 10.0,
+   "motivo": "propuesta de la IA"
+  },
+  {
+   "t": 1797027899.932,
+   "servo": 0,
+   "de": 20.0,
+   "a": 33.0,
+   "motivo": "el Nano se reinició o dejó de responder"
+  },
+  {
+   "t": 1797027946.852,
+   "servo": 4,
+   "de": 10.0,
+   "a": 14.0,
+   "motivo": "el voltaje cayó 419 mV"
+  },
+  {
+   "t": 1797027950.689,
+   "servo": 4,
+   "de": 14.0,
+   "a": 10.0,
+   "motivo": "el voltaje cae igual aunque vaya despacio"
+  },
+  {
+   "t": 1797027970.886,
+   "servo": 0,
+   "de": 33.0,
+   "a": 30.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797027984.308,
+   "servo": 0,
+   "de": 30.0,
+   "a": 27.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797028058.091,
+   "servo": 3,
+   "de": 16.0,
+   "a": 27.0,
+   "motivo": "el Nano se reinició o dejó de responder"
+  },
+  {
+   "t": 1797028066.787,
+   "servo": 3,
+   "de": 27.0,
+   "a": 44.0,
+   "motivo": "el Nano se reinició o dejó de responder"
+  },
+  {
+   "t": 1797028089.072,
+   "servo": 1,
+   "de": 26.0,
+   "a": 43.0,
+   "motivo": "el Nano se reinició o dejó de responder"
+  },
+  {
+   "t": 1797028400.36,
+   "servo": 4,
+   "de": 10.0,
+   "a": 14.0,
+   "motivo": "el voltaje cayó 412 mV"
+  },
+  {
+   "t": 1797028537.574,
+   "servo": 3,
+   "de": 44.0,
+   "a": 40.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797028551.476,
+   "servo": 3,
+   "de": 40.0,
+   "a": 36.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797028568.51,
+   "servo": 3,
+   "de": 36.0,
+   "a": 32.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797028627.467,
+   "servo": 1,
+   "de": 43.0,
+   "a": 60.0,
+   "motivo": "el Nano tuvo que frenar (4.38 V)"
+  },
+  {
+   "t": 1797029065.952,
+   "servo": 1,
+   "de": 60.0,
+   "a": 54.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797029087.931,
+   "servo": 2,
+   "de": 20.0,
+   "a": 18.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797029095.91,
+   "servo": 3,
+   "de": 32.0,
+   "a": 29.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797029102.818,
+   "servo": 4,
+   "de": 14.0,
+   "a": 19.0,
+   "motivo": "el voltaje cayó 421 mV"
+  },
+  {
+   "t": 1797029148.288,
+   "servo": 0,
+   "de": 27.0,
+   "a": 24.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797029218.567,
+   "servo": 4,
+   "de": 19.0,
+   "a": 14.0,
+   "motivo": "el voltaje cae igual aunque vaya despacio"
+  },
+  {
+   "t": 1797029285.15,
+   "servo": 0,
+   "de": 24.0,
+   "a": 32.0,
+   "motivo": "el voltaje cayó 366 mV"
+  },
+  {
+   "t": 1797029287.932,
+   "servo": 1,
+   "de": 54.0,
+   "a": 60.0,
+   "motivo": "el voltaje cayó 439 mV"
+  },
+  {
+   "t": 1797029294.342,
+   "servo": 3,
+   "de": 29.0,
+   "a": 26.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797029298.623,
+   "servo": 5,
+   "de": 10.0,
+   "a": 14.0,
+   "motivo": "el voltaje cayó 366 mV"
+  },
+  {
+   "t": 1797029350.528,
+   "servo": 4,
+   "de": 14.0,
+   "a": 23.0,
+   "motivo": "el Nano se reinició o dejó de responder"
+  },
+  {
+   "t": 1797029356.667,
+   "servo": 4,
+   "de": 23.0,
+   "a": 38.0,
+   "motivo": "el Nano se reinició o dejó de responder"
+  },
+  {
+   "t": 1797029362.56,
+   "servo": 5,
+   "de": 14.0,
+   "a": 18.0,
+   "motivo": "propuesta de la IA"
+  },
+  {
+   "t": 1797375365.239,
+   "servo": 2,
+   "de": 18.0,
+   "a": 24.0,
+   "motivo": "el voltaje cayó 383 mV"
+  },
+  {
+   "t": 1797375461.271,
+   "servo": 2,
+   "de": 24.0,
+   "a": 32.0,
+   "motivo": "el voltaje cayó 346 mV"
+  },
+  {
+   "t": 1797375509.955,
+   "servo": 2,
+   "de": 32.0,
+   "a": 24.0,
+   "motivo": "el voltaje cae igual aunque vaya despacio"
+  },
+  {
+   "t": 1797377085.593,
+   "servo": 0,
+   "de": 32.0,
+   "a": 29.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797377091.42,
+   "servo": 2,
+   "de": 24.0,
+   "a": 32.0,
+   "motivo": "el voltaje cayó 393 mV"
+  },
+  {
+   "t": 1797377103.256,
+   "servo": 4,
+   "de": 38.0,
+   "a": 50.0,
+   "motivo": "el voltaje cayó 393 mV"
+  },
+  {
+   "t": 1797377104.629,
+   "servo": 5,
+   "de": 18.0,
+   "a": 24.0,
+   "motivo": "el voltaje cayó 447 mV"
+  },
+  {
+   "t": 1797377155.996,
+   "servo": 4,
+   "de": 50.0,
+   "a": 60.0,
+   "motivo": "el Nano se reinició o dejó de responder"
+  },
+  {
+   "t": 1797377607.878,
+   "servo": 1,
+   "de": 60.0,
+   "a": 54.0,
+   "motivo": "6 movimientos seguidos sin forzarse"
+  },
+  {
+   "t": 1797377618.572,
+   "servo": 2,
+   "de": 32.0,
+   "a": 43.0,
+   "motivo": "el voltaje cayó 435 mV"
+  },
+  {
+   "t": 1797377621.124,
+   "servo": 2,
+   "de": 43.0,
+   "a": 32.0,
+   "motivo": "el voltaje cae igual aunque vaya despacio"
   }
  ],
  "ia": {
-  "resumen": "El brazo está reduciendo su velocidad automáticamente en el hombro y el codo para evitar que el sistema se apague por falta de energía. Actualmente, el robot prioriza la estabilidad sobre la rapidez debido a que los motores comparten alimentación con el controlador. Se recomienda encarecidamente instalar una fuente de alimentación independiente para los servos para recuperar la agilidad original.",
-  "t": 1797003713.892
+  "resumen": "El brazo está sufriendo micro-cortes de energía porque los motores demandan más potencia de la que la fuente puede entregar, provocando reinicios del sistema. Hemos ralentizado significativamente el hombro y la pinza para evitar que el robot se bloquee. Se recomienda no realizar movimientos bruscos y considerar una fuente de alimentación independiente para los motores.",
+  "t": 1797029362.56
  }
 }

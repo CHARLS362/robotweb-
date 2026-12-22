@@ -1,0 +1,425 @@
+17:49:21 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+17:49:22 [tx] TX → VER
+17:49:22 [rx] RX ← VER,RobotArm24G6_v2.5
+17:49:22 [tx] TX → STATUS
+17:49:22 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,22.0,15.0,0,4940
+17:49:22 [tx] TX → GETLIM
+17:49:22 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+17:49:22 [tx] TX → GETCAL
+17:49:22 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+17:49:29 [tx] TX → POSE,22,0,0,0,0,0
+17:49:29 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,22.0,15.0,0,4940
+17:49:29 [tx] TX → ARM
+17:49:29 [rx] Activando servos en 0°, 0°, 0°, 0°, 0°, 22°…
+17:49:41 [tx] TX → POSE,10,0,0,0,0,0
+17:49:41 [tx] TX → ARM
+17:49:41 [rx] Activando servos en 0°, 0°, 0°, 0°, 0°, 10°…
+17:49:49 [err] Se perdió la conexión con el brazo. Reintentando sola...
+17:49:54 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+17:49:54 [tx] TX → VER
+17:49:54 [rx] RX ← VER,RobotArm24G6_v2.5
+17:49:54 [tx] TX → STATUS
+17:49:54 [tx] TX → GETLIM
+17:49:54 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,22.0,15.0,0,4813
+17:49:54 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+17:49:54 [tx] TX → GETCAL
+17:49:55 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+17:49:56 [tx] TX → POSE,22,0,0,0,0,0
+17:49:56 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,22.0,15.0,0,4813
+17:49:57 [tx] TX → ARM
+17:49:57 [rx] Activando servos en 0°, 0°, 0°, 0°, 0°, 22°…
+17:50:00 [err] No encontré DroidCam en la red (192.168.100.0/24, 192.168.43.0/24). Abre la app en el celular, deja la pantalla encendida y comprueba que esté en la misma Wi-Fi que el PC.
+17:50:11 [tx] TX → POSE,22,0,0,0,0,0
+17:50:11 [tx] TX → ARM
+17:50:11 [rx] Activando servos en 0°, 0°, 0°, 0°, 0°, 22°…
+17:50:17 [tx] TX → POSE,22,0,0,0,0,0
+17:50:17 [tx] TX → ARM
+17:50:17 [rx] Activando servos en 0°, 0°, 0°, 0°, 0°, 22°…
+17:50:17 [err] Se perdió la conexión con el brazo. Reintentando sola...
+17:50:20 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+17:50:21 [tx] TX → VER
+17:50:21 [rx] RX ← VER,RobotArm24G6_v2.5
+17:50:21 [tx] TX → STATUS
+17:50:21 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,22.0,15.0,0,4940
+17:50:21 [tx] TX → GETLIM
+17:50:21 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+17:50:21 [tx] TX → GETCAL
+17:50:21 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+17:50:32 [tx] TX → POSE,22,0,0,0,0,0
+17:50:32 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,22.0,15.0,0,4940
+17:50:33 [tx] TX → ARM
+17:50:33 [rx] Activando servos en 0°, 0°, 0°, 0°, 0°, 22°…
+17:50:53 [err] Se perdió la conexión con el brazo. Reintentando sola...
+17:52:01 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+17:52:02 [tx] TX → VER
+17:52:02 [rx] RX ← VER,RobotArm24G6_v2.5
+17:52:02 [tx] TX → STATUS
+17:52:02 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,22.0,15.0,0,4918
+17:52:02 [tx] TX → GETLIM
+17:52:02 [tx] TX → GETCAL
+17:52:02 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+17:52:03 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+17:52:09 [tx] TX → POSE,10,0,0,0,0,0
+17:52:09 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,10.0,15.0,0,4918
+17:52:09 [tx] TX → ARM
+17:52:09 [rx] Activando servos en 0°, 0°, 0°, 0°, 0°, 10°…
+17:52:30 [err] Se perdió la conexión con el brazo. Reintentando sola...
+17:53:06 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+17:53:06 [tx] TX → VER
+17:53:06 [rx] RX ← VER,RobotArm24G6_v2.5
+17:53:06 [tx] TX → STATUS
+17:53:07 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,10.0,15.0,0,4962
+17:53:07 [tx] TX → GETLIM
+17:53:07 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+17:53:07 [tx] TX → GETCAL
+17:53:07 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+17:54:07 [err] Se perdió la conexión con el brazo. Reintentando sola...
+17:55:01 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+17:55:01 [tx] TX → VER
+17:55:01 [rx] RX ← VER,RobotArm24G6_v2.5
+17:55:01 [tx] TX → STATUS
+17:55:02 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,10.0,15.0,0,4918
+17:55:02 [tx] TX → GETLIM
+17:55:02 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+17:55:02 [tx] TX → GETCAL
+17:55:02 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+17:55:04 [err] No responde servidor.py. Ábrelo de nuevo con INICIAR_WEB.bat y no cierres su ventana.
+17:55:11 [tx] TX → POSE,10,0,0,0,0,0
+17:55:11 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,10.0,15.0,0,4918
+17:55:11 [tx] TX → ARM
+17:55:11 [rx] Activando servos en 0°, 0°, 0°, 0°, 0°, 10°…
+17:55:12 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,10.0,15.0,1,3498
+17:55:12 [rx] Servos activos en 0°, 0°, 0°, 0°, 0°, 10°.
+17:55:29 [tx] TX → A,10,5,0,0,0,0,26
+17:55:30 [rx] RX ← DONE,4712
+17:55:32 [tx] TX → A,10,3,0,0,0,0,39
+17:55:32 [rx] RX ← DONE,4813
+17:55:34 [tx] TX → A,10,8,0,0,0,0,50
+17:55:35 [rx] RX ← DONE,4793
+17:55:38 [tx] TX → A,10,23,0,0,0,0,50
+17:55:40 [rx] RX ← DONE,4793
+17:55:46 [tx] TX → A,10,23,15,0,0,0,50
+17:55:47 [rx] RX ← DONE,4732
+17:55:49 [tx] TX → A,10,23,30,0,0,0,50
+17:55:50 [rx] RX ← DONE,4855
+17:55:51 [tx] TX → A,10,23,45,0,0,0,50
+17:55:52 [rx] RX ← DONE,4876
+17:55:55 [tx] TX → A,25,23,45,0,0,0,50
+17:55:56 [rx] RX ← DONE,4876
+17:55:58 [tx] TX → A,10,23,45,0,0,0,50
+17:55:59 [rx] RX ← DONE,4876
+17:56:03 [tx] TX → A,10,23,45,15,0,0,50
+17:56:05 [err] Autoajuste: Codo (C) más despacio, 18 → 24 ms/° (el voltaje cayó 383 mV).
+17:56:05 [err] El voltaje bajó a 4.54 V durante el movimiento: el brazo está haciendo mucha fuerza.
+17:56:05 [rx] RX ← DONE,4541
+17:56:06 [tx] TX → A,10,23,45,3,0,0,50
+17:56:07 [rx] RX ← DONE,4560
+17:56:17 [tx] TX → A,10,23,45,8,0,0,50
+17:56:18 [rx] RX ← DONE,4876
+17:56:21 [tx] TX → A,10,23,45,8,3,0,50
+17:56:21 [rx] RX ← DONE,4876
+17:56:22 [err] Frenado: En esa postura el brazo ya se quedó sin fuerza 4 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente.
+17:56:28 [tx] TX → A,10,23,45,8,3,5,50
+17:56:29 [rx] RX ← DONE,4876
+17:56:31 [tx] TX → A,10,23,45,8,3,10,50
+17:56:31 [rx] RX ← DONE,4876
+17:56:35 [err] Frenado: En esa postura el brazo ya se quedó sin fuerza 4 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente.
+17:56:39 [err] Frenado: En esa postura el brazo ya se quedó sin fuerza 4 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente.
+17:57:40 [tx] TX → A,10,23,45,13,3,10,50
+17:57:41 [err] Autoajuste: Codo (C) más despacio, 24 → 32 ms/° (el voltaje cayó 346 mV).
+17:57:41 [rx] RX ← DONE,4578
+17:57:42 [tx] TX → A,10,23,45,8,3,10,50
+17:57:43 [rx] RX ← DONE,4578
+17:57:58 [tx] TX → A,10,23,45,8,3,5,50
+17:57:59 [rx] RX ← DONE,4876
+17:58:01 [tx] TX → A,10,23,45,8,3,0,50
+17:58:02 [rx] RX ← DONE,4876
+17:58:09 [err] Frenado: En esa postura el brazo ya se quedó sin fuerza 4 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente.
+17:58:24 [tx] TX → A,10,23,45,9,3,0,50
+17:58:26 [rx] RX ← DONE,4876
+17:58:28 [tx] TX → A,10,23,45,24,3,0,50
+17:58:29 [info] Autoajuste: Codo vuelve de 32 a 24 ms/° (el voltaje cae igual aunque vaya despacio).
+17:58:29 [err] Codo (C): el voltaje cae lo mismo aunque vaya despacio. No es la velocidad: puede estar bloqueado, chocando o sin fuerza. Pulsa «¿No responde? Diagnosticar» en Mover el brazo.
+17:58:29 [rx] RX ← DONE,4560
+17:58:31 [tx] TX → A,10,23,45,39,3,0,50
+17:58:33 [rx] RX ← DONE,4560
+17:58:35 [tx] TX → A,10,23,45,24,3,0,50
+17:58:37 [rx] RX ← DONE,4578
+17:58:38 [tx] TX → A,10,23,45,9,3,0,50
+17:58:39 [rx] RX ← DONE,4578
+17:58:42 [err] Frenado: En esa postura el brazo ya se quedó sin fuerza 9 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente.
+17:58:47 [tx] TX → A,10,38,45,9,3,0,50
+17:58:48 [rx] RX ← DONE,4834
+17:58:51 [tx] TX → A,10,38,30,9,3,0,50
+17:58:52 [rx] RX ← DONE,4855
+17:58:53 [tx] TX → A,10,38,45,9,3,0,50
+17:58:55 [rx] RX ← DONE,4876
+17:58:58 [tx] TX → A,25,38,45,9,3,0,50
+17:58:59 [rx] RX ← DONE,4876
+17:59:00 [tx] TX → A,40,38,45,9,3,0,50
+17:59:02 [rx] RX ← DONE,4876
+18:00:05 [err] Se perdió la conexión con el brazo. Reintentando sola...
+18:04:05 [err] No encontré DroidCam en la red (192.168.100.0/24, 192.168.43.0/24). Abre la app en el celular, deja la pantalla encendida y comprueba que esté en la misma Wi-Fi que el PC.
+18:14:06 [err] No encontré DroidCam en la red (192.168.100.0/24, 192.168.43.0/24). Abre la app en el celular, deja la pantalla encendida y comprueba que esté en la misma Wi-Fi que el PC.
+18:23:08 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+18:23:09 [tx] TX → VER
+18:23:09 [rx] RX ← VER,RobotArm24G6_v2.5
+18:23:09 [tx] TX → STATUS
+18:23:09 [rx] RX ← OK,0.0,3.0,9.0,38.0,45.0,40.0,15.0,0,4962
+18:23:09 [tx] TX → GETLIM
+18:23:09 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+18:23:09 [tx] TX → GETCAL
+18:23:09 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+18:23:27 [tx] TX → POSE,10,0,0,0,0,0
+18:23:27 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,10.0,15.0,0,4940
+18:23:27 [tx] TX → ARM
+18:23:27 [rx] Activando servos en 0°, 0°, 0°, 0°, 0°, 10°…
+18:23:48 [err] Se perdió la conexión con el brazo. Reintentando sola...
+18:23:53 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+18:23:54 [tx] TX → VER
+18:23:54 [rx] RX ← VER,RobotArm24G6_v2.5
+18:23:54 [tx] TX → STATUS
+18:23:54 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,10.0,15.0,0,4940
+18:23:54 [tx] TX → GETLIM
+18:23:54 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+18:23:54 [tx] TX → GETCAL
+18:23:54 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+18:23:58 [tx] TX → POSE,10,0,0,0,0,0
+18:23:58 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,10.0,15.0,0,4962
+18:23:58 [tx] TX → ARM
+18:23:58 [rx] Activando servos en 0°, 0°, 0°, 0°, 0°, 10°…
+18:24:02 [rx] RX ←      READY,RobotArm24G6_v2.5
+18:24:02 [rx] RX ← INFO,RST,4
+18:24:02 [err] El Nano se reinició al activar los servos (caída de voltaje).
+18:24:02 [rx] RX ← INFO,SLEEP
+18:24:02 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,10.0,15.0,0,3669
+18:24:07 [err] No encontré DroidCam en la red (192.168.100.0/24, 192.168.43.0/24). Abre la app en el celular, deja la pantalla encendida y comprueba que esté en la misma Wi-Fi que el PC.
+18:24:30 [tx] TX → POSE,10,0,0,0,0,0
+18:24:31 [tx] TX → ARM
+18:24:31 [rx] Activando servos en 0°, 0°, 0°, 0°, 0°, 10°…
+18:24:32 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,10.0,15.0,0,4876
+18:24:33 [rx] RX ← OK,0.0,0.0,0.0,0.0,0.0,10.0,15.0,1,4876
+18:24:33 [rx] Servos activos en 0°, 0°, 0°, 0°, 0°, 10°.
+18:24:43 [tx] TX → A,10,0,0,0,0,15,32
+18:24:44 [rx] RX ← DONE,4834
+18:24:44 [tx] TX → A,10,0,0,0,0,0,48
+18:24:45 [info] Autoajuste: Base (A) más rápido, 32 → 29 ms/° (6 movimientos seguidos sin forzarse).
+18:24:45 [rx] RX ← DONE,4834
+18:24:45 [info] Articulación A probada: se movió y volvió a 0°.
+18:24:45 [tx] TX → A,10,0,0,0,15,0,50
+18:24:46 [rx] RX ← DONE,4834
+18:24:46 [err] Frenado: Esa postura no es segura: el hombro (B) quedaría a menos de 3° de su tope.
+18:24:49 [info] Articulación B probada: se movió y volvió a 15°.
+18:24:49 [tx] TX → A,10,0,0,15,15,0,50
+18:24:51 [err] Autoajuste: Codo (C) más despacio, 24 → 32 ms/° (el voltaje cayó 393 mV).
+18:24:51 [err] El voltaje bajó a 4.54 V durante el movimiento: el brazo está haciendo mucha fuerza.
+18:24:51 [rx] RX ← DONE,4541
+18:24:51 [err] Frenado: Esa postura no es segura: el codo (C) quedaría a menos de 3° de su tope.
+18:24:54 [info] Articulación C probada: se movió y volvió a 15°.
+18:24:54 [err] Frenado: En esa postura el brazo ya se quedó sin fuerza 3 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente.
+18:24:57 [tx] TX → A,10,0,0,15,15,0,50
+18:25:00 [info] Articulación D probada: se movió y volvió a 0°.
+18:25:00 [tx] TX → A,10,0,15,15,15,0,50
+18:25:01 [rx] RX ← DONE,4693
+18:25:01 [tx] TX → A,10,0,0,15,15,0,50
+18:25:03 [err] Autoajuste: Giro de la pinza (E) más despacio, 38 → 50 ms/° (el voltaje cayó 393 mV).
+18:25:03 [err] El voltaje bajó a 4.54 V durante el movimiento: el brazo está haciendo mucha fuerza.
+18:25:03 [rx] RX ← DONE,4541
+18:25:03 [info] Articulación E probada: se movió y volvió a 0°.
+18:25:03 [tx] TX → A,25,0,0,15,15,0,50
+18:25:04 [err] Autoajuste: Pinza (F) más despacio, 18 → 24 ms/° (el voltaje cayó 447 mV).
+18:25:04 [err] El voltaje bajó a 4.49 V durante el movimiento: el brazo está haciendo mucha fuerza.
+18:25:04 [rx] RX ← DONE,4487
+18:25:04 [tx] TX → A,10,0,0,15,15,0,50
+18:25:06 [err] El voltaje bajó a 4.49 V durante el movimiento: el brazo está haciendo mucha fuerza.
+18:25:06 [rx] RX ← DONE,4487
+18:25:06 [info] Articulación F probada: se movió y volvió a 10°.
+18:25:43 [tx] TX → A,10,0,90,15,15,0,50
+18:25:55 [err] Autoajuste: Giro de la pinza (E) más despacio, 50 → 60 ms/° (el Nano se reinició o dejó de responder).
+18:25:56 [tx] TX → A,10,0,90,15,90,0,50
+18:26:04 [err] Se perdió la conexión con el brazo. Reintentando sola...
+18:26:09 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+18:26:09 [tx] TX → VER
+18:26:09 [rx] RX ← VER,RobotArm24G6_v2.5
+18:26:10 [tx] TX → STATUS
+18:26:10 [rx] RX ← OK,0.0,15.0,15.0,0.0,0.0,10.0,15.0,0,4940
+18:26:10 [tx] TX → GETLIM
+18:26:10 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+18:26:10 [tx] TX → GETCAL
+18:26:10 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+18:26:14 [tx] TX → POSE,10,0,0,15,15,0
+18:26:14 [rx] RX ← OK,0.0,15.0,15.0,0.0,0.0,10.0,15.0,0,4940
+18:26:14 [tx] TX → ARM
+18:26:14 [rx] Activando servos en 0°, 15°, 15°, 0°, 0°, 10°…
+18:26:19 [rx] RX ← �             �           ��    �   �                 READY,RobotArm24G6_v2.5
+18:26:19 [err] Autoajuste: Codo (C) más despacio, 24 → 39 ms/° (el Nano se reinició o dejó de responder).
+18:26:19 [err] Autoajuste: Muñeca (D) más despacio, 26 → 43 ms/° (el Nano se reinició o dejó de responder).
+18:26:19 [rx] RX ← INFO,RST,4
+18:26:19 [err] El Nano se reinició al activar los servos (caída de voltaje).
+18:26:19 [rx] RX ← INFO,SLEEP
+18:26:19 [rx] RX ← OK,0.0,15.0,15.0,0.0,0.0,10.0,15.0,0,3236
+18:26:38 [tx] TX → POSE,10,0,0,15,15,0
+18:26:38 [tx] TX → ARM
+18:26:38 [rx] Activando servos en 0°, 15°, 15°, 0°, 0°, 10°…
+18:26:46 [err] Se perdió la conexión con el brazo. Reintentando sola...
+18:26:49 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+18:26:49 [tx] TX → VER
+18:26:49 [rx] RX ← VER,RobotArm24G6_v2.5
+18:26:49 [tx] TX → STATUS
+18:26:49 [rx] RX ← OK,0.0,15.0,15.0,0.0,0.0,10.0,15.0,0,4918
+18:26:49 [tx] TX → GETLIM
+18:26:50 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+18:26:50 [tx] TX → GETCAL
+18:26:50 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+18:27:12 [err] Se perdió la conexión con el brazo. Reintentando sola...
+18:27:28 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+18:27:28 [tx] TX → VER
+18:27:28 [rx] RX ← VER,RobotArm24G6_v2.5
+18:27:28 [tx] TX → STATUS
+18:27:28 [rx] RX ← OK,0.0,15.0,15.0,0.0,0.0,10.0,15.0,0,4940
+18:27:28 [tx] TX → GETLIM
+18:27:28 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+18:27:29 [tx] TX → GETCAL
+18:27:29 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+18:27:35 [tx] TX → POSE,10,0,0,15,15,0
+18:27:35 [rx] RX ← OK,0.0,15.0,15.0,0.0,0.0,10.0,15.0,0,4940
+18:27:36 [tx] TX → ARM
+18:27:36 [rx] Activando servos en 0°, 15°, 15°, 0°, 0°, 10°…
+18:27:41 [tx] TX → POSE,10,0,0,15,15,0
+18:27:42 [tx] TX → ARM
+18:27:42 [rx] Activando servos en 0°, 15°, 15°, 0°, 0°, 10°…
+18:27:50 [tx] TX → POSE,10,0,0,15,15,0
+18:27:51 [tx] TX → ARM
+18:27:51 [rx] Activando servos en 0°, 15°, 15°, 0°, 0°, 10°…
+18:27:56 [err] Se perdió la conexión con el brazo. Reintentando sola...
+18:28:03 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+18:28:03 [tx] TX → VER
+18:28:03 [rx] RX ← VER,RobotArm24G6_v2.5
+18:28:03 [tx] TX → STATUS
+18:28:03 [rx] RX ← OK,0.0,15.0,15.0,0.0,0.0,10.0,15.0,0,4940
+18:28:03 [tx] TX → GETLIM
+18:28:03 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+18:28:04 [tx] TX → GETCAL
+18:28:04 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+18:28:14 [tx] TX → POSE,10,0,0,15,15,1
+18:28:15 [rx] RX ← OK,1.0,15.0,15.0,0.0,0.0,10.0,15.0,0,4940
+18:28:15 [tx] TX → ARM
+18:28:15 [rx] Activando servos en 1°, 15°, 15°, 0°, 0°, 10°…
+18:28:16 [rx] RX ← OK,1.0,15.0,15.0,0.0,0.0,10.0,15.0,1,4218
+18:28:16 [rx] Servos activos en 1°, 15°, 15°, 0°, 0°, 10°.
+18:28:43 [tx] TX → A,10,0,0,15,15,6,29
+18:28:43 [err] Se perdió la conexión con el brazo. Reintentando sola...
+18:28:45 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+18:28:45 [tx] TX → VER
+18:28:45 [rx] RX ← VER,RobotArm24G6_v2.5
+18:28:45 [tx] TX → STATUS
+18:28:46 [rx] RX ← OK,1.0,15.0,15.0,0.0,0.0,10.0,15.0,0,4918
+18:28:46 [tx] TX → GETLIM
+18:28:46 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+18:28:46 [tx] TX → GETCAL
+18:28:46 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+18:28:47 [tx] TX → POSE,10,0,0,15,15,1
+18:28:47 [rx] RX ← OK,1.0,15.0,15.0,0.0,0.0,10.0,15.0,0,4918
+18:28:48 [tx] TX → ARM
+18:28:48 [rx] Activando servos en 1°, 15°, 15°, 0°, 0°, 10°…
+18:28:56 [tx] TX → POSE,10,0,0,15,15,1
+18:28:57 [tx] TX → ARM
+18:28:57 [rx] Activando servos en 1°, 15°, 15°, 0°, 0°, 10°…
+18:29:08 [err] Se perdió la conexión con el brazo. Reintentando sola...
+18:29:13 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+18:29:14 [tx] TX → VER
+18:29:14 [rx] RX ← VER,RobotArm24G6_v2.5
+18:29:14 [tx] TX → STATUS
+18:29:14 [rx] RX ← OK,1.0,15.0,15.0,0.0,0.0,10.0,15.0,0,4940
+18:29:14 [tx] TX → GETLIM
+18:29:14 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+18:29:14 [tx] TX → GETCAL
+18:29:14 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+18:29:27 [tx] TX → POSE,10,0,0,15,15,1
+18:29:28 [rx] RX ← OK,1.0,15.0,15.0,0.0,0.0,10.0,15.0,0,4940
+18:29:28 [tx] TX → ARM
+18:29:28 [rx] Activando servos en 1°, 15°, 15°, 0°, 0°, 10°…
+18:29:35 [tx] TX → POSE,10,0,0,15,15,1
+18:29:35 [tx] TX → ARM
+18:29:35 [rx] Activando servos en 1°, 15°, 15°, 0°, 0°, 10°…
+18:29:48 [err] Se perdió la conexión con el brazo. Reintentando sola...
+18:32:35 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+18:32:35 [tx] TX → VER
+18:32:35 [rx] RX ← VER,RobotArm24G6_v2.5
+18:32:35 [tx] TX → STATUS
+18:32:36 [rx] RX ← OK,1.0,15.0,15.0,0.0,0.0,10.0,15.0,0,4962
+18:32:36 [tx] TX → GETLIM
+18:32:36 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+18:32:36 [tx] TX → GETCAL
+18:32:36 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+18:32:57 [tx] TX → POSE,10,0,0,15,15,1
+18:32:57 [err] Se perdió la conexión con el brazo. Reintentando sola...
+18:32:57 [rx] Activando servos en 1°, 15°, 15°, 0°, 0°, 10°…
+18:33:03 [rx] Reconectado a 9600 bps (Bluetooth / COM)
+18:33:04 [tx] TX → VER
+18:33:04 [rx] RX ← VER,RobotArm24G6_v2.5
+18:33:04 [tx] TX → STATUS
+18:33:04 [rx] RX ← OK,1.0,15.0,15.0,0.0,0.0,10.0,15.0,0,4940
+18:33:04 [tx] TX → GETLIM
+18:33:04 [rx] RX ← LIM,0,180,0,180,0,180,0,180,0,180,10,130
+18:33:04 [tx] TX → GETCAL
+18:33:04 [rx] RX ← CAL,0.00,0.00,0.00,0.00,0.00,0.00
+18:33:07 [tx] TX → POSE,10,0,0,15,15,1
+18:33:07 [rx] RX ← OK,1.0,15.0,15.0,0.0,0.0,10.0,15.0,0,4940
+18:33:07 [tx] TX → ARM
+18:33:07 [rx] Activando servos en 1°, 15°, 15°, 0°, 0°, 10°…
+18:33:08 [rx] RX ← OK,1.0,15.0,15.0,0.0,0.0,10.0,15.0,1,4752
+18:33:08 [rx] Servos activos en 1°, 15°, 15°, 0°, 0°, 10°.
+18:33:15 [tx] TX → A,10,0,0,15,15,6,29
+18:33:16 [rx] RX ← DONE,4834
+18:33:17 [tx] TX → A,10,0,0,15,15,11,44
+18:33:18 [rx] RX ← DONE,4813
+18:33:23 [tx] TX → A,10,0,0,15,20,11,50
+18:33:23 [rx] RX ← DONE,4834
+18:33:25 [tx] TX → A,10,0,0,15,25,11,50
+18:33:26 [rx] RX ← DONE,4834
+18:33:27 [tx] TX → A,10,0,0,15,30,11,50
+18:33:27 [info] Autoajuste: Hombro (B) más rápido, 60 → 54 ms/° (6 movimientos seguidos sin forzarse).
+18:33:27 [rx] RX ← DONE,4834
+18:33:28 [tx] TX → A,10,0,0,15,35,11,50
+18:33:29 [rx] RX ← DONE,4813
+18:33:30 [tx] TX → A,10,0,0,15,40,11,50
+18:33:30 [rx] RX ← DONE,4834
+18:33:31 [tx] TX → A,10,0,0,15,45,11,50
+18:33:32 [rx] RX ← DONE,4834
+18:33:35 [tx] TX → A,10,0,0,20,45,11,50
+18:33:36 [rx] RX ← DONE,4855
+18:33:37 [tx] TX → A,10,0,0,25,45,11,50
+18:33:38 [err] Autoajuste: Codo (C) más despacio, 32 → 43 ms/° (el voltaje cayó 435 mV).
+18:33:38 [err] El voltaje bajó a 4.50 V durante el movimiento: el brazo está haciendo mucha fuerza.
+18:33:38 [rx] RX ← DONE,4505
+18:33:39 [tx] TX → A,10,0,0,30,45,11,50
+18:33:40 [err] El voltaje bajó a 4.50 V durante el movimiento: el brazo está haciendo mucha fuerza.
+18:33:40 [rx] RX ← DONE,4505
+18:33:40 [tx] TX → A,10,0,0,35,45,11,50
+18:33:41 [info] Autoajuste: Codo vuelve de 43 a 32 ms/° (el voltaje cae igual aunque vaya despacio).
+18:33:41 [err] Codo (C): el voltaje cae lo mismo aunque vaya despacio. No es la velocidad: puede estar bloqueado, chocando o sin fuerza. Pulsa «¿No responde? Diagnosticar» en Mover el brazo.
+18:33:41 [err] El voltaje bajó a 4.50 V durante el movimiento: el brazo está haciendo mucha fuerza.
+18:33:41 [rx] RX ← DONE,4505
+18:33:41 [tx] TX → A,10,0,0,40,45,11,50
+18:33:42 [err] El voltaje bajó a 4.50 V durante el movimiento: el brazo está haciendo mucha fuerza.
+18:33:42 [rx] RX ← DONE,4505
+18:33:42 [tx] TX → A,10,0,0,45,45,11,50
+18:33:43 [err] El voltaje bajó a 4.50 V durante el movimiento: el brazo está haciendo mucha fuerza.
+18:33:43 [rx] RX ← DONE,4505
+18:33:43 [tx] TX → A,10,0,0,50,45,11,50
+18:33:44 [err] El voltaje bajó a 4.52 V durante el movimiento: el brazo está haciendo mucha fuerza.
+18:33:44 [rx] RX ← DONE,4523
+18:33:44 [tx] TX → A,10,0,0,55,45,11,50
+18:33:45 [err] El voltaje bajó a 4.54 V durante el movimiento: el brazo está haciendo mucha fuerza.
+18:33:45 [rx] RX ← DONE,4541
+18:33:47 [tx] TX → A,10,0,0,60,45,11,50
+18:33:48 [err] El voltaje bajó a 4.52 V durante el movimiento: el brazo está haciendo mucha fuerza.
+18:33:48 [rx] RX ← DONE,4523
+18:34:08 [err] No encontré DroidCam en la red (192.168.100.0/24, 192.168.43.0/24). Abre la app en el celular, deja la pantalla encendida y comprueba que esté en la misma Wi-Fi que el PC.
+18:34:35 [err] Se perdió la conexión con el brazo. Reintentando sola...
+18:35:26 [err] No responde servidor.py. Ábrelo de nuevo con INICIAR_WEB.bat y no cierres su ventana.
+18:35:26 [err] No responde servidor.py. Ábrelo de nuevo con INICIAR_WEB.bat y no cierres su ventana.
+18:46:27 [err] No responde servidor.py. Ábrelo de nuevo con INICIAR_WEB.bat y no cierres su ventana.
+18:46:27 [err] No responde servidor.py. Ábrelo de nuevo con INICIAR_WEB.bat y no cierres su ventana.
+19:05:05 [err] No encontré DroidCam en la red (192.168.100.0/24, 192.168.43.0/24). Abre la app en el celular, deja la pantalla encendida y comprueba que esté en la misma Wi-Fi que el PC.

@@ -50,7 +50,8 @@ const state = {
   visualAngles: AXES.map(a => a.home),
   offsets: [0, 0, 0, 0, 0, 0],
   cartesian: { x: 0, y: 160, z: 120, pitch: -85 },
-  speed: 15,
+  speed: 22,
+  antiPeak: localStorage.getItem('robotarm_antipeak') !== '0',
   connected: false,
   armed: null,          // null: desconocido · false: servos dormidos (firmware v2.3) · true: activos
   userClosed: false,    // el operador pulsó Desconectar: no reconectar solo
@@ -629,8 +630,43 @@ function setAllAngles(anglesArray, speed = state.speed) {
   return ArmMath.estimateMoveMs(from, clamped, state.speed);
 }
 
-async function moveAndWait(angles, speed) {
-  const est = setAllAngles(angles, speed);
+async function moveAndWait(angles, speed = state.speed) {
+  const cur = [...state.motion.state.pos];
+  const target = angles.map((v, i) => Math.max(AXES[i].min, Math.min(AXES[i].max, Math.round(v * 10) / 10)));
+
+  // Modo Anti-Pico (LM2596S): si se mueven varios ejes pesados a la vez, escalona el hombro (B)
+  // por separado para reducir el pico de corriente y evitar caídas de voltaje / cortes BT.
+  if (state.antiPeak) {
+    const moving = target.map((v, i) => Math.abs(v - cur[i]) > 6);
+    const heavyCount = (moving[0] ? 1 : 0) + (moving[1] ? 1 : 0) + (moving[2] ? 1 : 0) + (moving[3] ? 1 : 0);
+    if (heavyCount >= 2 && moving[1]) {
+      const token = state.seqToken;
+      let stepPos = [...cur];
+
+      // Fase 1: Base (A), Giro (E) y Pinza (F) primero (menor par)
+      if (moving[0] || moving[4] || moving[5]) {
+        stepPos[0] = target[0];
+        stepPos[4] = target[4];
+        stepPos[5] = target[5];
+        const est1 = setAllAngles(stepPos, speed);
+        await waitForArrival(est1);
+        if (token !== state.seqToken) return;
+      }
+
+      // Fase 2: Hombro (B) solo y suave (es el eje que carga todo el peso del brazo)
+      stepPos[1] = target[1];
+      const est2 = setAllAngles(stepPos, Math.max(speed, 26));
+      await waitForArrival(est2);
+      if (token !== state.seqToken) return;
+
+      // Fase 3: Codo (C) y Muñeca (D) hasta la postura final
+      const est3 = setAllAngles(target, speed);
+      await waitForArrival(est3);
+      return;
+    }
+  }
+
+  const est = setAllAngles(target, speed);
   await waitForArrival(est);
 }
 

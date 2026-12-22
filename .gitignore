@@ -3,10 +3,6 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Logs y registros locales de ejecución
-web/registros/logs/
-web/registros/eventos.jsonl
-
 # Sistema y editores
 .DS_Store
 Thumbs.db

@@ -1,0 +1,36 @@
+18:17:22 [err] No responde servidor.py. Ábrelo de nuevo con INICIAR_WEB.bat y no cierres su ventana.
+18:25:22 [rx] RX ← OK,90.0,90.0,90.0,90.0,90.0,45.0,15.0,1,4950
+18:25:22 [tx] TX → A,90,60,90,90,90,45,30
+18:25:22 [err] Autoajuste: Hombro (B) más despacio, 18 → 24 ms/° (el voltaje cayó 390 mV).
+18:25:22 [rx] RX ← DONE,4560
+18:25:28 [tx] TX → A,60,60,90,90,90,45,8
+18:25:28 [rx] RX ← DONE,4920
+18:25:32 [tx] TX → A,90,60,90,90,90,45,8
+18:25:32 [rx] RX ← DONE,4920
+18:25:36 [tx] TX → A,60,60,90,90,90,45,8
+18:25:36 [rx] RX ← DONE,4920
+18:25:40 [tx] TX → A,90,60,90,90,90,45,8
+18:25:40 [rx] RX ← DONE,4920
+18:25:44 [tx] TX → A,60,60,90,90,90,45,8
+18:25:44 [rx] RX ← DONE,4920
+18:25:48 [tx] TX → A,90,60,90,90,90,45,8
+18:25:49 [info] Autoajuste: Base (A) más rápido, 8 → 7 ms/° (6 movimientos seguidos sin forzarse).
+18:25:49 [rx] RX ← DONE,4920
+18:25:53 [tx] TX → A,90,90,120,90,90,45,30
+18:25:53 [err] El Nano frenó: los 5 V bajaron a 4.42 V durante el movimiento (los servos piden más corriente de la que da la fuente).
+18:25:53 [rx] RX ← INFO,VBAJO,4420
+18:25:53 [err] Autoajuste: Hombro (B) más despacio, 24 → 39 ms/° (el Nano tuvo que frenar (4.40 V)).
+18:25:53 [err] Autoajuste: Codo (C) más despacio, 14 → 23 ms/° (el Nano tuvo que frenar (4.40 V)).
+18:25:53 [err] El voltaje bajó a 4.40 V durante el movimiento: el brazo está haciendo mucha fuerza.
+18:25:53 [rx] RX ← DONE,4400
+18:26:25 [info] Modo Simulación activado.
+18:26:26 [tx] SIM → A,90,110,90,90,90,45,39
+18:26:27 [tx] SIM → A,90,60,90,90,90,45,50
+18:26:30 [tx] SIM → A,90,110,90,90,90,45,39
+18:26:32 [tx] SIM → A,90,60,90,90,90,45,50
+18:26:35 [tx] SIM → A,90,110,90,90,90,45,39
+18:26:37 [tx] SIM → A,90,60,90,90,90,45,50
+18:26:40 [tx] SIM → A,90,110,90,90,90,45,39
+18:26:43 [tx] SIM → A,90,60,90,90,90,45,50
+18:26:46 [info] Autoajuste: Hombro (B) más rápido, 39 → 35 ms/° (6 movimientos seguidos sin forzarse).
+18:27:12 [err] No responde servidor.py. Ábrelo de nuevo con INICIAR_WEB.bat y no cierres su ventana.

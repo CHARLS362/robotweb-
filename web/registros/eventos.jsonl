@@ -1,0 +1,326 @@
+{"t": 1796856426.076, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1796856661.451, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1796856751.479, "tipo": "conexion", "angulos": [90.0, 90.0, 90.0, 90.0, 90.0, 45.0], "detalle": "se cortó Bluetooth"}
+{"t": 1796856761.339, "tipo": "freno", "servo": 3, "angulos": [70.8, 72.8, 73.8, 0.0, 58.5, 124.5], "valor": 4.46, "detalle": "Esa postura no es segura: la muñeca (D) quedaría a menos de 3° de su tope."}
+{"t": 1796856803.891, "tipo": "freno", "servo": 3, "angulos": [75.8, 72.8, 73.8, 5.0, 58.5, 124.5], "valor": 4.46, "detalle": "Esa postura no es segura: la muñeca (D) quedaría a menos de 3° de su tope."}
+{"t": 1796857043.132, "tipo": "conexion", "angulos": [1.0, 25.0, 17.0, 5.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1796857153.705, "tipo": "conexion", "angulos": [1.0, 25.0, 17.0, 5.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1796857296.26, "tipo": "freno", "servo": 2, "angulos": [5.0, 65.0, 15.0, 0.0, 0.0, 10.0], "valor": 11.66, "detalle": "Esa postura no es segura: el codo (C) quedaría a menos de 3° de su tope."}
+{"t": 1796857332.266, "tipo": "freno", "servo": 3, "angulos": [5.0, 65.0, 10.0, 5.0, 0.0, 10.0], "valor": 2.56, "detalle": "Esa postura no es segura: la muñeca (D) quedaría a menos de 3° de su tope."}
+{"t": 1796857397.394, "tipo": "freno", "servo": 3, "angulos": [5.0, 65.0, 10.0, 5.0, 35.0, 130.0], "valor": 2.56, "detalle": "Esa postura no es segura: la muñeca (D) quedaría a menos de 3° de su tope."}
+{"t": 1796857414.795, "tipo": "freno", "servo": 2, "angulos": [5.0, 65.0, 10.0, 35.0, 35.0, 130.0], "valor": 13.63, "detalle": "Esa postura no es segura: el codo (C) quedaría a menos de 3° de su tope."}
+{"t": 1796857610.608, "tipo": "conexion", "angulos": [5.0, 90.0, 90.0, 90.0, 90.0, 130.0], "detalle": "se cortó Bluetooth"}
+{"t": 1796857663.676, "tipo": "conexion", "angulos": [90.0, 103.3, 21.6, 6.7, 90.0, 81.8], "detalle": "se cortó Bluetooth"}
+{"t": 1796857690.905, "tipo": "freno", "servo": 3, "angulos": [90.0, 103.0, 32.0, 7.0, 90.0, 82.0], "valor": 1.6, "detalle": "Esa postura no es segura: la muñeca (D) quedaría a menos de 3° de su tope."}
+{"t": 1796857782.039, "tipo": "conexion", "angulos": [10.0, 73.0, 32.0, 147.0, 40.0, 127.0], "detalle": "se cortó Bluetooth"}
+{"t": 1796857905.04, "tipo": "conexion", "angulos": [10.0, 103.0, 32.0, 27.0, 0.0, 115.0], "detalle": "se cortó Bluetooth"}
+{"t": 1796857945.127, "tipo": "conexion", "angulos": [10.0, 103.0, 32.0, 27.0, 0.0, 130.0], "detalle": "se cortó Bluetooth"}
+{"t": 1796857975.795, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1796858128.341, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797003092.757, "tipo": "reinicio", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "detalle": "el Nano se reinició mientras trabajaba"}
+{"t": 1797003092.758, "tipo": "reinicio", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "detalle": "el Nano se reinició por caída de voltaje"}
+{"t": 1797003108.935, "tipo": "tope", "servo": 0, "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "destino": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "valor": 0.0, "detalle": "Base en su tope (0°)"}
+{"t": 1797003114.513, "tipo": "tope", "servo": 1, "angulos": [0.0, 3.0, 0.0, 0.0, 0.0, 10.0], "destino": [0.0, 3.0, 0.0, 0.0, 0.0, 10.0], "valor": 3.0, "detalle": "Hombro en su tope (3°)"}
+{"t": 1797003129.714, "tipo": "ajuste", "servo": 1, "angulos": [0.0, 68.0, 0.0, 0.0, 0.0, 10.0], "valor": 16.0, "detalle": "Hombro: 18 → 16 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797003137.631, "tipo": "ajuste", "servo": 2, "angulos": [0.0, 68.0, 15.0, 0.0, 0.0, 10.0], "valor": 19.0, "detalle": "Codo: 14 → 19 ms/° (el voltaje cayó 395 mV)"}
+{"t": 1797003137.633, "tipo": "voltaje", "angulos": [0.0, 68.0, 15.0, 0.0, 0.0, 10.0], "vmin": 4523.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797003139.174, "tipo": "ajuste", "servo": 2, "angulos": [0.0, 68.0, 30.0, 0.0, 0.0, 10.0], "valor": 26.0, "detalle": "Codo: 19 → 26 ms/° (el voltaje cayó 395 mV)"}
+{"t": 1797003139.176, "tipo": "voltaje", "angulos": [0.0, 68.0, 30.0, 0.0, 0.0, 10.0], "vmin": 4523.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797003140.894, "tipo": "ajuste", "servo": 2, "angulos": [0.0, 68.0, 45.0, 0.0, 0.0, 10.0], "valor": 35.0, "detalle": "Codo: 26 → 35 ms/° (el voltaje cayó 377 mV)"}
+{"t": 1797003140.896, "tipo": "voltaje", "angulos": [0.0, 68.0, 45.0, 0.0, 0.0, 10.0], "vmin": 4541.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797003143.262, "tipo": "ajuste", "servo": 2, "angulos": [0.0, 68.0, 30.0, 0.0, 0.0, 10.0], "valor": 47.0, "detalle": "Codo: 35 → 47 ms/° (el voltaje cayó 377 mV)"}
+{"t": 1797003143.263, "tipo": "voltaje", "angulos": [0.0, 68.0, 30.0, 0.0, 0.0, 10.0], "vmin": 4541.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797003145.11, "tipo": "ajuste", "servo": 2, "angulos": [0.0, 68.0, 15.0, 0.0, 0.0, 10.0], "valor": 60.0, "detalle": "Codo: 47 → 60 ms/° (el voltaje cayó 377 mV)"}
+{"t": 1797003145.113, "tipo": "voltaje", "angulos": [0.0, 68.0, 15.0, 0.0, 0.0, 10.0], "vmin": 4541.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797003148.972, "tipo": "tope", "servo": 2, "angulos": [0.0, 68.0, 3.0, 0.0, 0.0, 10.0], "destino": [0.0, 68.0, 3.0, 0.0, 0.0, 10.0], "valor": 3.0, "detalle": "Codo en su tope (3°)"}
+{"t": 1797003153.733, "tipo": "ajuste", "servo": 3, "angulos": [0.0, 68.0, 3.0, 3.0, 0.0, 10.0], "valor": 14.0, "detalle": "Muñeca: 10 → 14 ms/° (el voltaje cayó 358 mV)"}
+{"t": 1797003153.737, "tipo": "tope", "servo": 3, "angulos": [0.0, 68.0, 3.0, 3.0, 0.0, 10.0], "destino": [0.0, 68.0, 3.0, 3.0, 0.0, 10.0], "valor": 3.0, "detalle": "Muñeca en su tope (3°)"}
+{"t": 1797003175.564, "tipo": "tope", "servo": 5, "angulos": [0.0, 68.0, 3.0, 63.0, 15.0, 10.0], "destino": [0.0, 68.0, 3.0, 63.0, 15.0, 10.0], "valor": 10.0, "detalle": "Pinza en su tope (10°)"}
+{"t": 1797003190.219, "tipo": "tope", "servo": 0, "angulos": [0.0, 68.0, 3.0, 63.0, 15.0, 85.0], "destino": [0.0, 68.0, 3.0, 63.0, 15.0, 85.0], "valor": 0.0, "detalle": "Base en su tope (0°)"}
+{"t": 1797003198.421, "tipo": "tope", "servo": 2, "angulos": [0.0, 83.0, 3.0, 63.0, 15.0, 85.0], "destino": [0.0, 83.0, 3.0, 63.0, 15.0, 85.0], "valor": 3.0, "detalle": "Codo en su tope (3°)"}
+{"t": 1797003346.519, "tipo": "sesion", "angulos": [0.0, 53.0, 33.0, 48.0, 30.0, 115.0], "datos": {"tope_A": 4.0, "mov_B": 9.0, "grados_B": 113.0, "tope_B": 4.0, "mov_C": 8.0, "grados_C": 117.0, "tope_C": 5.0, "mov_D": 8.0, "grados_D": 108.0, "tope_D": 1.0, "mov_E": 6.0, "grados_E": 90.0, "tope_F": 1.0, "mov_F": 7.0, "grados_F": 105.0, "minutos": 5.0}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797003481.061, "tipo": "conexion", "angulos": [0.0, 53.0, 63.0, 33.0, 30.0, 100.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797003587.03, "tipo": "tope", "servo": 0, "angulos": [0.0, 53.0, 48.0, 33.0, 30.0, 100.0], "destino": [0.0, 53.0, 48.0, 33.0, 30.0, 100.0], "valor": 0.0, "detalle": "Base en su tope (0°)"}
+{"t": 1797003646.519, "tipo": "sesion", "angulos": [5.0, 53.0, 48.0, 33.0, 30.0, 100.0], "datos": {"mov_F": 1.0, "grados_F": 15.0, "mov_E": 2.0, "grados_E": 30.0, "mov_D": 3.0, "grados_D": 45.0, "mov_C": 7.0, "grados_C": 105.0, "tope_A": 2.0, "mov_A": 11.0, "grados_A": 75.0, "minutos": 5.0}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797003657.072, "tipo": "ajuste", "servo": 1, "angulos": [20.0, 90.0, 90.0, 90.0, 90.0, 100.0], "valor": 22.0, "detalle": "Hombro: 16 → 22 ms/° (el voltaje cayó 362 mV)"}
+{"t": 1797003657.073, "tipo": "ajuste", "servo": 3, "angulos": [20.0, 90.0, 90.0, 90.0, 90.0, 100.0], "valor": 19.0, "detalle": "Muñeca: 14 → 19 ms/° (el voltaje cayó 362 mV)"}
+{"t": 1797003701.094, "tipo": "ajuste", "servo": 1, "angulos": [20.0, 75.0, 90.0, 105.0, 60.0, 115.0], "valor": 30.0, "detalle": "Hombro: 22 → 30 ms/° (el voltaje cayó 344 mV)"}
+{"t": 1797003704.229, "tipo": "ajuste", "servo": 0, "angulos": [5.0, 75.0, 90.0, 105.0, 60.0, 115.0], "valor": 11.0, "detalle": "Base: 8 → 11 ms/° (el voltaje cayó 344 mV)"}
+{"t": 1797003741.221, "tipo": "ajuste", "servo": 1, "angulos": [20.0, 75.0, 90.0, 105.0, 60.0, 115.0], "valor": 27.0, "detalle": "Hombro: 30 → 27 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797003776.948, "tipo": "sesion", "angulos": [0.0, 68.0, 25.0, 48.0, 30.0, 60.0], "datos": {"mov_C": 1.0, "grados_C": 15.0, "freno_B": 3.0, "minutos": 4.1}, "detalle": "sin brazo"}
+{"t": 1797003788.155, "tipo": "calibracion", "servo": 0, "angulos": [90.0, 90.0, 90.0, 90.0, 90.0, 45.0], "valor": 1.25, "detalle": "cero de Base: corrección 1.25°"}
+{"t": 1797003790.779, "tipo": "calibracion", "servo": 1, "angulos": [90.0, 90.0, 90.0, 90.0, 90.0, 45.0], "valor": 0.0, "detalle": "cero de Hombro: corrección 0.00°"}
+{"t": 1797003793.394, "tipo": "calibracion", "servo": 2, "angulos": [90.0, 90.0, 90.0, 90.0, 90.0, 45.0], "valor": 0.0, "detalle": "cero de Codo: corrección 0.00°"}
+{"t": 1797003796.018, "tipo": "calibracion", "servo": 3, "angulos": [90.0, 90.0, 90.0, 90.0, 90.0, 45.0], "valor": 0.0, "detalle": "cero de Muñeca: corrección 0.00°"}
+{"t": 1797003798.649, "tipo": "calibracion", "servo": 4, "angulos": [90.0, 90.0, 90.0, 90.0, 90.0, 45.0], "valor": 0.0, "detalle": "cero de Giro de la pinza: corrección 0.00°"}
+{"t": 1797003801.258, "tipo": "calibracion", "servo": 5, "angulos": [90.0, 90.0, 90.0, 90.0, 90.0, 10.0], "valor": 0.0, "detalle": "cero de Pinza: corrección 0.00°"}
+{"t": 1797003803.883, "tipo": "calibracion", "angulos": [90.0, 90.0, 90.0, 90.0, 90.0, 10.0], "detalle": "ceros: A 1.25°, B 0.00°, C 0.00°, D 0.00°, E 0.00°, F 0.00° · precisión: coincide"}
+{"t": 1797003827.341, "tipo": "sesion", "angulos": [90.0, 90.0, 90.0, 90.0, 90.0, 45.0], "datos": {"mov_F": 2.0, "grados_F": 70.0, "minutos": 0.8}, "detalle": "simulación"}
+{"t": 1797003946.702, "tipo": "sesion", "angulos": [5.0, 75.0, 75.0, 90.0, 45.0, 115.0], "datos": {"mov_A": 10.0, "grados_A": 150.0, "mov_B": 10.0, "grados_B": 172.0, "mov_C": 4.0, "grados_C": 87.0, "mov_D": 5.0, "grados_D": 117.0, "mov_E": 8.0, "grados_E": 165.0, "mov_F": 5.0, "grados_F": 75.0, "minutos": 5.0}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797004005.684, "tipo": "conexion", "angulos": [5.0, 75.0, 75.0, 90.0, 45.0, 115.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797004238.765, "tipo": "tope", "servo": 5, "angulos": [0.0, 70.0, 75.0, 85.0, 45.0, 130.0], "destino": [0.0, 70.0, 75.0, 85.0, 45.0, 130.0], "valor": 130.0, "detalle": "Pinza en su tope (130°)"}
+{"t": 1797004293.628, "tipo": "sesion", "angulos": [0.0, 70.0, 75.0, 85.0, 45.0, 100.0], "datos": {"mov_A": 1.0, "grados_A": 5.0, "mov_B": 1.0, "grados_B": 5.0, "mov_C": 2.0, "grados_C": 10.0, "mov_D": 1.0, "grados_D": 5.0, "mov_E": 2.0, "grados_E": 10.0, "mov_F": 6.0, "grados_F": 55.0, "tope_F": 2.0, "minutos": 5.0}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797004547.743, "tipo": "sesion", "angulos": [0.0, 70.0, 75.0, 85.0, 45.0, 100.0], "datos": {"mov_F": 4.0, "grados_F": 60.0, "tope_F": 1.0, "tope_A": 1.0, "mov_A": 18.0, "grados_A": 270.0, "minutos": 4.2}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797004612.397, "tipo": "ajuste", "servo": 5, "angulos": [0.0, 70.0, 75.0, 85.0, 0.0, 115.0], "valor": 12.0, "detalle": "Pinza: 7 → 12 ms/° (el Nano se reinició o dejó de responder)"}
+{"t": 1797004612.399, "tipo": "sin_respuesta", "angulos": [0.0, 70.0, 75.0, 85.0, 0.0, 115.0], "destino": [0.0, 70.0, 75.0, 85.0, 0.0, 115.0], "valor": 632.0, "detalle": "sin DONE tras 4265 ms (Bluetooth)"}
+{"t": 1797004614.141, "tipo": "tope", "servo": 0, "angulos": [0.0, 70.0, 75.0, 85.0, 0.0, 115.0], "destino": [0.0, 70.0, 75.0, 85.0, 0.0, 115.0], "valor": 0.0, "detalle": "Base en su tope (0°)"}
+{"t": 1797004620.0, "tipo": "ajuste", "servo": 0, "angulos": [15.0, 70.0, 75.0, 85.0, 0.0, 115.0], "valor": 19.0, "detalle": "Base: 11 → 19 ms/° (el Nano se reinició o dejó de responder)"}
+{"t": 1797004620.002, "tipo": "sin_respuesta", "angulos": [15.0, 70.0, 75.0, 85.0, 0.0, 115.0], "destino": [15.0, 70.0, 75.0, 85.0, 0.0, 115.0], "valor": 632.0, "detalle": "sin DONE tras 4265 ms (Bluetooth)"}
+{"t": 1797004628.889, "tipo": "conexion", "angulos": [30.0, 70.0, 75.0, 85.0, 0.0, 115.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797004663.019, "tipo": "conexion", "angulos": [0.0, 70.0, 75.0, 85.0, 0.0, 115.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797004673.245, "tipo": "tope", "servo": 0, "angulos": [0.0, 70.0, 75.0, 85.0, 0.0, 115.0], "destino": [0.0, 70.0, 75.0, 85.0, 0.0, 115.0], "valor": 0.0, "detalle": "Base en su tope (0°)"}
+{"t": 1797004675.654, "tipo": "ajuste", "servo": 0, "angulos": [15.0, 70.0, 75.0, 85.0, 0.0, 115.0], "valor": 26.0, "detalle": "Base: 19 → 26 ms/° (el voltaje cayó 409 mV)"}
+{"t": 1797004675.656, "tipo": "voltaje", "angulos": [15.0, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4523.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797004682.977, "tipo": "ajuste", "servo": 5, "angulos": [15.0, 70.0, 75.0, 85.0, 0.0, 130.0], "valor": 20.0, "detalle": "Pinza: 12 → 20 ms/° (el Nano se reinició o dejó de responder)"}
+{"t": 1797004682.979, "tipo": "sin_respuesta", "angulos": [15.0, 70.0, 75.0, 85.0, 0.0, 130.0], "destino": [15.0, 70.0, 75.0, 85.0, 0.0, 130.0], "valor": 783.0, "detalle": "sin DONE tras 4567 ms (Bluetooth)"}
+{"t": 1797004691.817, "tipo": "ajuste", "servo": 5, "angulos": [15.0, 70.0, 75.0, 85.0, 0.0, 115.0], "valor": 33.0, "detalle": "Pinza: 20 → 33 ms/° (el Nano se reinició o dejó de responder)"}
+{"t": 1797004691.819, "tipo": "sin_respuesta", "angulos": [15.0, 70.0, 75.0, 85.0, 0.0, 115.0], "destino": [15.0, 70.0, 75.0, 85.0, 0.0, 115.0], "valor": 1008.0, "detalle": "sin DONE tras 5017 ms (Bluetooth)"}
+{"t": 1797004698.648, "tipo": "conexion", "angulos": [0.0, 70.0, 75.0, 85.0, 0.0, 115.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797004737.778, "tipo": "ajuste", "servo": 0, "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "valor": 43.0, "detalle": "Base: 26 → 43 ms/° (el Nano se reinició o dejó de responder)"}
+{"t": 1797004737.779, "tipo": "sin_respuesta", "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "destino": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "valor": 577.0, "detalle": "sin DONE tras 4155 ms (Bluetooth)"}
+{"t": 1797004743.817, "tipo": "conexion", "angulos": [5.0, 70.0, 75.0, 85.0, 0.0, 115.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797004768.599, "tipo": "conexion", "angulos": [15.0, 70.0, 75.0, 85.0, 0.0, 115.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797004791.175, "tipo": "voltaje", "angulos": [11.4, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4434.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.178, "tipo": "voltaje", "angulos": [11.2, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4417.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.182, "tipo": "voltaje", "angulos": [11.2, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4417.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.273, "tipo": "voltaje", "angulos": [10.3, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4434.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.374, "tipo": "voltaje", "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4434.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.564, "tipo": "voltaje", "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4417.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.567, "tipo": "voltaje", "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4417.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.569, "tipo": "voltaje", "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4434.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.575, "tipo": "voltaje", "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4417.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.661, "tipo": "voltaje", "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4417.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.664, "tipo": "voltaje", "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4434.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.731, "tipo": "voltaje", "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4434.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.746, "tipo": "voltaje", "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4434.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.786, "tipo": "voltaje", "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4434.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.86, "tipo": "voltaje", "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4434.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.897, "tipo": "voltaje", "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4434.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.94, "tipo": "voltaje", "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4434.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797004791.968, "tipo": "ajuste", "servo": 0, "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "valor": 60.0, "detalle": "Base: 43 → 60 ms/° (el Nano tuvo que frenar (4.42 V))"}
+{"t": 1797004791.97, "tipo": "voltaje", "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "vmin": 4417.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797004792.897, "tipo": "freno", "servo": 1, "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "destino": [5.0, 70.0, 75.0, 85.0, 0.0, 115.0], "valor": 7.31, "detalle": "En esa postura el brazo ya se quedó sin fuerza 19 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente."}
+{"t": 1797004800.448, "tipo": "freno", "servo": 1, "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "destino": [5.0, 70.0, 75.0, 85.0, 0.0, 115.0], "valor": 7.31, "detalle": "En esa postura el brazo ya se quedó sin fuerza 19 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente."}
+{"t": 1797004806.07, "tipo": "freno", "servo": 1, "angulos": [10.0, 70.0, 75.0, 85.0, 0.0, 115.0], "destino": [15.0, 70.0, 75.0, 85.0, 0.0, 115.0], "valor": 7.31, "detalle": "En esa postura el brazo ya se quedó sin fuerza 19 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente."}
+{"t": 1797004822.177, "tipo": "voltaje", "angulos": [10.0, 90.0, 90.0, 90.0, 0.0, 115.0], "vmin": 4469.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797004827.306, "tipo": "voltaje", "angulos": [5.0, 90.0, 90.0, 90.0, 0.0, 115.0], "vmin": 4469.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797004830.848, "tipo": "tope", "servo": 0, "angulos": [0.0, 90.0, 90.0, 90.0, 0.0, 115.0], "destino": [0.0, 90.0, 90.0, 90.0, 0.0, 115.0], "valor": 0.0, "detalle": "Base en su tope (0°)"}
+{"t": 1797004847.857, "tipo": "sesion", "angulos": [0.0, 90.0, 90.0, 90.0, 0.0, 100.0], "datos": {"tope_A": 5.0, "mov_A": 19.0, "grados_A": 165.0, "mov_F": 10.0, "grados_F": 90.0, "mov_E": 5.0, "grados_E": 75.0, "freno_B": 3.0, "minutos": 5.0}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797004855.355, "tipo": "tope", "servo": 0, "angulos": [0.0, 90.0, 90.0, 90.0, 0.0, 100.0], "destino": [0.0, 90.0, 90.0, 90.0, 0.0, 100.0], "valor": 0.0, "detalle": "Base en su tope (0°)"}
+{"t": 1797004859.05, "tipo": "tope", "servo": 4, "angulos": [0.0, 90.0, 90.0, 90.0, 0.0, 100.0], "destino": [0.0, 90.0, 90.0, 90.0, 0.0, 100.0], "valor": 0.0, "detalle": "Giro de la pinza en su tope (0°)"}
+{"t": 1797004875.87, "tipo": "ajuste", "servo": 5, "angulos": [0.0, 90.0, 90.0, 90.0, 20.0, 115.0], "valor": 30.0, "detalle": "Pinza: 33 → 30 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797004877.873, "tipo": "tope", "servo": 5, "angulos": [0.0, 90.0, 90.0, 90.0, 20.0, 130.0], "destino": [0.0, 90.0, 90.0, 90.0, 20.0, 130.0], "valor": 130.0, "detalle": "Pinza en su tope (130°)"}
+{"t": 1797004885.781, "tipo": "tope", "servo": 5, "angulos": [0.0, 90.0, 90.0, 90.0, 20.0, 130.0], "destino": [0.0, 90.0, 90.0, 90.0, 20.0, 130.0], "valor": 130.0, "detalle": "Pinza en su tope (130°)"}
+{"t": 1797004949.336, "tipo": "conexion", "angulos": [0.0, 90.0, 90.0, 90.0, 20.0, 130.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797005204.217, "tipo": "calibracion", "angulos": [90.0, 90.0, 90.0, 90.0, 90.0, 45.0], "detalle": "orden de cables: Base en D9, Hombro en D8, Codo en D7, Muñeca en D5, Giro de la pinza en D6, Pinza en D4"}
+{"t": 1797022656.014, "tipo": "conexion", "angulos": [0.0, 90.0, 90.0, 90.0, 20.0, 130.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797023005.165, "tipo": "conexion", "angulos": [120.0, 20.0, 90.0, 90.0, 90.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797023058.012, "tipo": "ajuste", "servo": 5, "angulos": [120.0, 20.0, 90.0, 90.0, 90.0, 15.0], "valor": 10.0, "detalle": "Pinza: 7 → 10 ms/° (el voltaje cayó 348 mV)"}
+{"t": 1797023060.47, "tipo": "tope", "servo": 5, "angulos": [120.0, 20.0, 90.0, 90.0, 90.0, 10.0], "destino": [120.0, 20.0, 90.0, 90.0, 90.0, 10.0], "valor": 10.0, "detalle": "Pinza en su tope (10°)"}
+{"t": 1797023109.119, "tipo": "tope", "servo": 0, "angulos": [180.0, 20.0, 90.0, 90.0, 90.0, 10.0], "destino": [180.0, 20.0, 90.0, 90.0, 90.0, 10.0], "valor": 180.0, "detalle": "Base en su tope (180°)"}
+{"t": 1797023124.299, "tipo": "sesion", "angulos": [180.0, 20.0, 90.0, 75.0, 90.0, 10.0], "datos": {"mov_A": 20.0, "grados_A": 299.7, "mov_F": 8.0, "grados_F": 100.0, "tope_F": 2.0, "tope_A": 1.0, "mov_B": 2.0, "grados_B": 30.0, "mov_C": 2.0, "grados_C": 30.0, "mov_D": 1.0, "grados_D": 15.0, "minutos": 5.0}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797023141.218, "tipo": "ajuste", "servo": 4, "angulos": [180.0, 20.0, 90.0, 45.0, 75.0, 10.0], "valor": 10.0, "detalle": "Giro de la pinza: 7 → 10 ms/° (el voltaje cayó 345 mV)"}
+{"t": 1797023145.067, "tipo": "diagnostico", "servo": 4, "angulos": [180.0, 20.0, 90.0, 45.0, 75.0, 10.0], "valor": 326.0, "detalle": "Giro de la pinza: posible bloqueo (cae 326 mV a cualquier velocidad)"}
+{"t": 1797023155.957, "tipo": "ajuste", "servo": 2, "angulos": [180.0, 20.0, 105.0, 45.0, 90.0, 10.0], "valor": 19.0, "detalle": "Codo: 14 → 19 ms/° (el voltaje cayó 307 mV)"}
+{"t": 1797023239.975, "tipo": "ajuste", "servo": 2, "angulos": [180.0, 35.0, 65.0, 45.0, 50.0, 25.0], "valor": 17.0, "detalle": "Codo: 19 → 17 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797023270.698, "tipo": "ajuste", "servo": 1, "angulos": [180.0, 30.0, 85.0, 45.0, 50.0, 25.0], "valor": 16.0, "detalle": "Hombro: 18 → 16 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797023299.966, "tipo": "tope", "servo": 1, "angulos": [180.0, 3.0, 44.5, 45.0, 50.0, 25.0], "destino": [180.0, 3.0, 44.5, 45.0, 50.0, 25.0], "valor": 3.0, "detalle": "Hombro en su tope (3°)"}
+{"t": 1797023334.105, "tipo": "tope", "servo": 1, "angulos": [180.0, 3.0, 44.5, 45.0, 50.0, 25.0], "destino": [180.0, 3.0, 44.5, 45.0, 50.0, 25.0], "valor": 3.0, "detalle": "Hombro en su tope (3°)"}
+{"t": 1797023375.203, "tipo": "reinicio", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "vmin": 4876.0, "detalle": "el Nano se reinició por caída de voltaje"}
+{"t": 1797023424.301, "tipo": "sesion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "datos": {"mov_D": 8.0, "grados_D": 120.0, "mov_E": 16.0, "grados_E": 230.0, "mov_C": 25.0, "grados_C": 590.0, "mov_F": 3.0, "grados_F": 45.0, "mov_B": 13.0, "grados_B": 253.0, "tope_B": 10.0, "minutos": 5.0}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797023437.528, "tipo": "freno", "servo": 1, "angulos": [0.0, 15.0, 0.0, 0.0, 0.0, 10.0], "destino": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "valor": 14.17, "detalle": "Esa postura no es segura: el hombro (B) quedaría a menos de 3° de su tope."}
+{"t": 1797023441.973, "tipo": "freno", "servo": 2, "angulos": [0.0, 15.0, 15.0, 0.0, 0.0, 10.0], "destino": [0.0, 15.0, 0.0, 0.0, 0.0, 10.0], "valor": 7.1, "detalle": "Esa postura no es segura: el codo (C) quedaría a menos de 3° de su tope."}
+{"t": 1797023446.09, "tipo": "freno", "servo": 3, "angulos": [0.0, 15.0, 15.0, 15.0, 0.0, 10.0], "destino": [0.0, 15.0, 15.0, 0.0, 0.0, 10.0], "valor": 4.46, "detalle": "Esa postura no es segura: la muñeca (D) quedaría a menos de 3° de su tope."}
+{"t": 1797023450.378, "tipo": "voltaje", "angulos": [0.0, 15.0, 15.0, 15.0, 15.0, 10.0], "vmin": 4541.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797023451.747, "tipo": "voltaje", "angulos": [0.0, 15.0, 15.0, 15.0, 0.0, 10.0], "vmin": 4523.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797023453.11, "tipo": "voltaje", "angulos": [0.0, 15.0, 15.0, 15.0, 0.0, 25.0], "vmin": 4523.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797023453.116, "tipo": "freno", "servo": 1, "angulos": [0.0, 15.0, 15.0, 15.0, 0.0, 25.0], "destino": [0.0, 15.0, 15.0, 15.0, 0.0, 10.0], "valor": 13.69, "detalle": "En esa postura el brazo ya se quedó sin fuerza 3 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente."}
+{"t": 1797023461.151, "tipo": "ajuste", "servo": 1, "angulos": [0.0, 90.0, 90.0, 90.0, 90.0, 25.0], "valor": 22.0, "detalle": "Hombro: 16 → 22 ms/° (el voltaje cayó 340 mV)"}
+{"t": 1797023461.152, "tipo": "ajuste", "servo": 2, "angulos": [0.0, 90.0, 90.0, 90.0, 90.0, 25.0], "valor": 23.0, "detalle": "Codo: 17 → 23 ms/° (el voltaje cayó 340 mV)"}
+{"t": 1797023465.392, "tipo": "diagnostico", "servo": 2, "angulos": [0.0, 90.0, 90.0, 90.0, 90.0, 25.0], "valor": 322.0, "detalle": "Codo: posible bloqueo (cae 322 mV a cualquier velocidad)"}
+{"t": 1797023466.452, "tipo": "ajuste", "servo": 3, "angulos": [0.0, 90.0, 90.0, 105.0, 90.0, 25.0], "valor": 14.0, "detalle": "Muñeca: 10 → 14 ms/° (el voltaje cayó 303 mV)"}
+{"t": 1797023470.643, "tipo": "diagnostico", "servo": 5, "angulos": [0.0, 90.0, 90.0, 90.0, 90.0, 40.0], "valor": 303.0, "detalle": "Pinza: posible bloqueo (cae 303 mV a cualquier velocidad)"}
+{"t": 1797023489.138, "tipo": "voltaje", "angulos": [0.0, 90.0, 90.0, 90.0, 90.0, 40.0], "vmin": 4523.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797023490.354, "tipo": "voltaje", "angulos": [0.0, 90.0, 90.0, 90.0, 90.0, 25.0], "vmin": 4541.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797023611.629, "tipo": "conexion", "angulos": [0.0, 90.0, 90.0, 90.0, 95.0, 25.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797023672.916, "tipo": "conexion", "angulos": [0.0, 90.0, 90.0, 90.0, 95.0, 25.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797023716.352, "tipo": "conexion", "angulos": [0.0, 90.0, 90.0, 90.0, 95.0, 25.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797023724.299, "tipo": "sesion", "angulos": [0.0, 90.0, 90.0, 90.0, 95.0, 25.0], "datos": {"mov_A": 4.0, "grados_A": 60.0, "mov_B": 6.0, "grados_B": 150.0, "freno_B": 3.0, "mov_C": 6.0, "grados_C": 150.0, "freno_C": 1.0, "mov_D": 6.0, "grados_D": 150.0, "freno_D": 1.0, "mov_E": 12.0, "grados_E": 245.0, "mov_F": 5.0, "grados_F": 75.0, "minutos": 5.0}, "detalle": "sin brazo"}
+{"t": 1797023765.289, "tipo": "ajuste", "servo": 0, "angulos": [0.0, 90.0, 90.0, 90.0, 95.0, 25.0], "valor": 20.0, "detalle": "Base: 8 → 20 ms/° (propuesta de la IA)"}
+{"t": 1797023765.289, "tipo": "ajuste", "servo": 1, "angulos": [0.0, 90.0, 90.0, 90.0, 95.0, 25.0], "valor": 26.0, "detalle": "Hombro: 22 → 26 ms/° (propuesta de la IA)"}
+{"t": 1797023765.289, "tipo": "ajuste", "servo": 2, "angulos": [0.0, 90.0, 90.0, 90.0, 95.0, 25.0], "valor": 20.0, "detalle": "Codo: 17 → 20 ms/° (propuesta de la IA)"}
+{"t": 1797023765.29, "tipo": "ajuste", "servo": 3, "angulos": [0.0, 90.0, 90.0, 90.0, 95.0, 25.0], "valor": 16.0, "detalle": "Muñeca: 14 → 16 ms/° (propuesta de la IA)"}
+{"t": 1797023765.29, "tipo": "ajuste", "servo": 4, "angulos": [0.0, 90.0, 90.0, 90.0, 95.0, 25.0], "valor": 10.0, "detalle": "Giro de la pinza: 7 → 10 ms/° (propuesta de la IA)"}
+{"t": 1797023765.29, "tipo": "ajuste", "servo": 5, "angulos": [0.0, 90.0, 90.0, 90.0, 95.0, 25.0], "valor": 10.0, "detalle": "Pinza: 7 → 10 ms/° (propuesta de la IA)"}
+{"t": 1797023818.11, "tipo": "conexion", "angulos": [0.0, 90.0, 90.0, 90.0, 95.0, 25.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797023976.726, "tipo": "conexion", "angulos": [0.0, 90.0, 90.0, 90.0, 95.0, 25.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797027613.733, "tipo": "conexion", "angulos": [0.0, 90.0, 90.0, 90.0, 95.0, 25.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797027727.441, "tipo": "conexion", "angulos": [0.0, 90.0, 90.0, 90.0, 95.0, 25.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797027766.468, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797027852.063, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797027863.966, "tipo": "reinicio", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "detalle": "el Nano se reinició por caída de voltaje"}
+{"t": 1797027880.439, "tipo": "tope", "servo": 0, "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "destino": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "valor": 0.0, "detalle": "Base en su tope (0°)"}
+{"t": 1797027899.932, "tipo": "ajuste", "servo": 0, "angulos": [65.0, 0.0, 0.0, 0.0, 0.0, 10.0], "valor": 33.0, "detalle": "Base: 20 → 33 ms/° (el Nano se reinició o dejó de responder)"}
+{"t": 1797027899.936, "tipo": "sin_respuesta", "angulos": [65.0, 0.0, 0.0, 0.0, 0.0, 10.0], "destino": [65.0, 0.0, 0.0, 0.0, 0.0, 10.0], "valor": 1083.0, "detalle": "sin DONE tras 5167 ms (Bluetooth)"}
+{"t": 1797027916.142, "tipo": "conexion", "angulos": [65.0, 0.0, 0.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797027942.447, "tipo": "tope", "servo": 4, "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "destino": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "valor": 0.0, "detalle": "Giro de la pinza en su tope (0°)"}
+{"t": 1797027946.853, "tipo": "ajuste", "servo": 4, "angulos": [0.0, 0.0, 0.0, 0.0, 15.0, 10.0], "valor": 14.0, "detalle": "Giro de la pinza: 10 → 14 ms/° (el voltaje cayó 419 mV)"}
+{"t": 1797027946.856, "tipo": "voltaje", "angulos": [0.0, 0.0, 0.0, 0.0, 15.0, 10.0], "vmin": 4505.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797027948.239, "tipo": "voltaje", "angulos": [0.0, 0.0, 0.0, 0.0, 30.0, 10.0], "vmin": 4505.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797027950.69, "tipo": "diagnostico", "servo": 4, "angulos": [0.0, 0.0, 0.0, 0.0, 15.0, 10.0], "valor": 419.0, "detalle": "Giro de la pinza: posible bloqueo (cae 419 mV a cualquier velocidad)"}
+{"t": 1797027950.693, "tipo": "voltaje", "angulos": [0.0, 0.0, 0.0, 0.0, 15.0, 10.0], "vmin": 4505.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797027958.513, "tipo": "tope", "servo": 0, "angulos": [0.0, 0.0, 0.0, 0.0, 15.0, 10.0], "destino": [0.0, 0.0, 0.0, 0.0, 15.0, 10.0], "valor": 0.0, "detalle": "Base en su tope (0°)"}
+{"t": 1797027970.886, "tipo": "ajuste", "servo": 0, "angulos": [90.0, 0.0, 0.0, 0.0, 15.0, 10.0], "valor": 30.0, "detalle": "Base: 33 → 30 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797027984.309, "tipo": "ajuste", "servo": 0, "angulos": [180.0, 0.0, 0.0, 0.0, 15.0, 10.0], "valor": 27.0, "detalle": "Base: 30 → 27 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797027987.352, "tipo": "tope", "servo": 0, "angulos": [180.0, 0.0, 0.0, 0.0, 15.0, 10.0], "destino": [180.0, 0.0, 0.0, 0.0, 15.0, 10.0], "valor": 180.0, "detalle": "Base en su tope (180°)"}
+{"t": 1797027996.132, "tipo": "tope", "servo": 0, "angulos": [180.0, 0.0, 0.0, 0.0, 15.0, 10.0], "destino": [180.0, 0.0, 0.0, 0.0, 15.0, 10.0], "valor": 180.0, "detalle": "Base en su tope (180°)"}
+{"t": 1797028002.475, "tipo": "tope", "servo": 1, "angulos": [180.0, 3.0, 0.0, 0.0, 15.0, 10.0], "destino": [180.0, 3.0, 0.0, 0.0, 15.0, 10.0], "valor": 3.0, "detalle": "Hombro en su tope (3°)"}
+{"t": 1797028034.486, "tipo": "tope", "servo": 3, "angulos": [180.0, 3.0, 0.0, 3.0, 15.0, 10.0], "destino": [180.0, 3.0, 0.0, 3.0, 15.0, 10.0], "valor": 3.0, "detalle": "Muñeca en su tope (3°)"}
+{"t": 1797028039.625, "tipo": "tope", "servo": 3, "angulos": [180.0, 3.0, 0.0, 3.0, 15.0, 10.0], "destino": [180.0, 3.0, 0.0, 3.0, 15.0, 10.0], "valor": 3.0, "detalle": "Muñeca en su tope (3°)"}
+{"t": 1797028058.091, "tipo": "ajuste", "servo": 3, "angulos": [180.0, 3.0, 0.0, 48.0, 15.0, 10.0], "valor": 27.0, "detalle": "Muñeca: 16 → 27 ms/° (el Nano se reinició o dejó de responder)"}
+{"t": 1797028058.093, "tipo": "sin_respuesta", "angulos": [180.0, 3.0, 0.0, 48.0, 15.0, 10.0], "destino": [180.0, 3.0, 0.0, 48.0, 15.0, 10.0], "valor": 1083.0, "detalle": "sin DONE tras 5167 ms (Bluetooth)"}
+{"t": 1797028066.787, "tipo": "ajuste", "servo": 3, "angulos": [180.0, 3.0, 0.0, 63.0, 15.0, 10.0], "valor": 44.0, "detalle": "Muñeca: 27 → 44 ms/° (el Nano se reinició o dejó de responder)"}
+{"t": 1797028066.789, "tipo": "sin_respuesta", "angulos": [180.0, 3.0, 0.0, 63.0, 15.0, 10.0], "destino": [180.0, 3.0, 0.0, 63.0, 15.0, 10.0], "valor": 1083.0, "detalle": "sin DONE tras 5167 ms (Bluetooth)"}
+{"t": 1797028069.95, "tipo": "tope", "servo": 1, "angulos": [180.0, 3.0, 0.0, 63.0, 15.0, 10.0], "destino": [180.0, 3.0, 0.0, 63.0, 15.0, 10.0], "valor": 3.0, "detalle": "Hombro en su tope (3°)"}
+{"t": 1797028074.273, "tipo": "conexion", "angulos": [180.0, 18.0, 0.0, 63.0, 15.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797028089.072, "tipo": "ajuste", "servo": 1, "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "valor": 43.0, "detalle": "Hombro: 26 → 43 ms/° (el Nano se reinició o dejó de responder)"}
+{"t": 1797028089.075, "tipo": "reinicio", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "vmin": 4813.0, "detalle": "el Nano se reinició por caída de voltaje"}
+{"t": 1797028100.899, "tipo": "reinicio", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "vmin": 4813.0, "detalle": "el Nano se reinició por caída de voltaje"}
+{"t": 1797028101.787, "tipo": "sesion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "datos": {"tope_A": 6.0, "mov_A": 18.0, "grados_A": 375.0, "tope_E": 2.0, "mov_E": 3.0, "grados_E": 45.0, "mov_B": 3.0, "grados_B": 42.0, "tope_B": 3.0, "mov_D": 9.0, "grados_D": 63.0, "tope_D": 8.0, "minutos": 5.0}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797028110.445, "tipo": "tope", "servo": 5, "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "destino": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "valor": 10.0, "detalle": "Pinza en su tope (10°)"}
+{"t": 1797028140.034, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797028296.272, "tipo": "reinicio", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "vmin": 4793.0, "detalle": "el Nano se reinició por caída de voltaje"}
+{"t": 1797028300.297, "tipo": "sesion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "datos": {"mov_F": 2.0, "grados_F": 30.0, "tope_F": 1.0, "minutos": 3.3}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797028394.141, "tipo": "freno", "servo": 1, "angulos": [0.0, 15.0, 0.0, 0.0, 0.0, 10.0], "destino": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "valor": 14.17, "detalle": "Esa postura no es segura: el hombro (B) quedaría a menos de 3° de su tope."}
+{"t": 1797028400.36, "tipo": "ajuste", "servo": 4, "angulos": [0.0, 15.0, 0.0, 0.0, 15.0, 10.0], "valor": 14.0, "detalle": "Giro de la pinza: 10 → 14 ms/° (el voltaje cayó 412 mV)"}
+{"t": 1797028400.363, "tipo": "voltaje", "angulos": [0.0, 15.0, 0.0, 0.0, 15.0, 10.0], "vmin": 4505.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797028401.817, "tipo": "voltaje", "angulos": [0.0, 15.0, 0.0, 0.0, 0.0, 10.0], "vmin": 4523.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797028481.654, "tipo": "tope", "servo": 0, "angulos": [0.0, 15.0, 0.0, 0.0, 0.0, 10.0], "destino": [0.0, 15.0, 0.0, 0.0, 0.0, 10.0], "valor": 0.0, "detalle": "Base en su tope (0°)"}
+{"t": 1797028494.185, "tipo": "tope", "servo": 0, "angulos": [0.0, 15.0, 0.0, 0.0, 0.0, 10.0], "destino": [0.0, 15.0, 0.0, 0.0, 0.0, 10.0], "valor": 0.0, "detalle": "Base en su tope (0°)"}
+{"t": 1797028523.263, "tipo": "tope", "servo": 3, "angulos": [10.0, 15.0, 0.0, 3.0, 0.0, 10.0], "destino": [10.0, 15.0, 0.0, 3.0, 0.0, 10.0], "valor": 3.0, "detalle": "Muñeca en su tope (3°)"}
+{"t": 1797028537.574, "tipo": "ajuste", "servo": 3, "angulos": [10.0, 15.0, 0.0, 58.0, 0.0, 10.0], "valor": 40.0, "detalle": "Muñeca: 44 → 40 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797028551.477, "tipo": "ajuste", "servo": 3, "angulos": [10.0, 15.0, 0.0, 148.0, 0.0, 10.0], "valor": 36.0, "detalle": "Muñeca: 40 → 36 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797028555.758, "tipo": "tope", "servo": 3, "angulos": [10.0, 15.0, 0.0, 177.0, 0.0, 10.0], "destino": [10.0, 15.0, 0.0, 177.0, 0.0, 10.0], "valor": 177.0, "detalle": "Muñeca en su tope (177°)"}
+{"t": 1797028568.51, "tipo": "ajuste", "servo": 3, "angulos": [10.0, 15.0, 0.0, 117.0, 0.0, 10.0], "valor": 32.0, "detalle": "Muñeca: 36 → 32 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797028579.589, "tipo": "tope", "servo": 4, "angulos": [10.0, 15.0, 0.0, 57.0, 0.0, 10.0], "destino": [10.0, 15.0, 0.0, 57.0, 0.0, 10.0], "valor": 0.0, "detalle": "Giro de la pinza en su tope (0°)"}
+{"t": 1797028584.383, "tipo": "tope", "servo": 5, "angulos": [10.0, 15.0, 0.0, 57.0, 0.0, 10.0], "destino": [10.0, 15.0, 0.0, 57.0, 0.0, 10.0], "valor": 10.0, "detalle": "Pinza en su tope (10°)"}
+{"t": 1797028590.375, "tipo": "tope", "servo": 5, "angulos": [10.0, 15.0, 0.0, 57.0, 0.0, 10.0], "destino": [10.0, 15.0, 0.0, 57.0, 0.0, 10.0], "valor": 10.0, "detalle": "Pinza en su tope (10°)"}
+{"t": 1797028622.983, "tipo": "voltaje", "angulos": [36.9, 44.7, 7.3, 40.1, 30.3, 34.2], "vmin": 4400.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797028623.081, "tipo": "voltaje", "angulos": [38.7, 46.7, 7.7, 39.0, 32.3, 35.8], "vmin": 4382.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797028623.172, "tipo": "voltaje", "angulos": [40.6, 48.8, 8.3, 37.7, 34.5, 37.5], "vmin": 4417.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797028623.276, "tipo": "voltaje", "angulos": [42.3, 50.6, 8.7, 36.7, 36.3, 39.0], "vmin": 4434.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797028623.374, "tipo": "voltaje", "angulos": [44.0, 52.6, 9.2, 35.6, 38.3, 40.5], "vmin": 4400.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797028623.384, "tipo": "voltaje", "angulos": [44.0, 52.6, 9.2, 35.6, 38.3, 40.5], "vmin": 4417.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797028623.463, "tipo": "voltaje", "angulos": [45.8, 54.5, 9.7, 34.5, 40.3, 42.1], "vmin": 4400.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797028623.474, "tipo": "voltaje", "angulos": [45.8, 54.5, 9.7, 34.5, 40.3, 42.1], "vmin": 4417.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797028623.567, "tipo": "voltaje", "angulos": [47.6, 56.5, 10.2, 33.3, 42.3, 43.8], "vmin": 4400.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797028623.672, "tipo": "voltaje", "angulos": [49.4, 58.5, 10.6, 32.2, 44.3, 45.3], "vmin": 4400.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797028623.756, "tipo": "voltaje", "angulos": [50.8, 60.0, 11.0, 31.3, 45.9, 46.6], "vmin": 4400.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797028623.861, "tipo": "voltaje", "angulos": [52.6, 62.0, 11.5, 30.2, 47.9, 48.2], "vmin": 4400.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797028623.862, "tipo": "voltaje", "angulos": [52.6, 62.0, 11.5, 30.2, 47.9, 48.2], "vmin": 4434.0, "detalle": "el Nano redujo la velocidad para no reiniciarse (v2.5)"}
+{"t": 1797028627.467, "tipo": "ajuste", "servo": 1, "angulos": [90.0, 103.3, 21.6, 6.7, 90.0, 81.8], "valor": 60.0, "detalle": "Hombro: 43 → 60 ms/° (el Nano tuvo que frenar (4.38 V))"}
+{"t": 1797028627.47, "tipo": "voltaje", "angulos": [90.0, 103.3, 21.6, 6.7, 90.0, 81.8], "vmin": 4382.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797028674.96, "tipo": "sesion", "angulos": [90.0, 103.3, 21.6, 6.7, 90.0, 81.8], "datos": {"mov_B": 2.0, "grados_B": 103.3, "freno_B": 1.0, "mov_E": 3.0, "grados_E": 120.0, "tope_A": 2.0, "mov_A": 3.0, "grados_A": 90.0, "mov_D": 23.0, "grados_D": 347.3, "tope_D": 4.0, "tope_E": 1.0, "tope_F": 5.0, "mov_F": 5.0, "grados_F": 131.8, "mov_C": 1.0, "grados_C": 21.6, "minutos": 5.0}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797028881.589, "tipo": "conexion", "angulos": [90.0, 103.3, 21.6, 6.7, 90.0, 81.8], "detalle": "se cortó Bluetooth"}
+{"t": 1797029065.952, "tipo": "ajuste", "servo": 1, "angulos": [90.0, 43.0, 22.0, 7.0, 90.0, 82.0], "valor": 54.0, "detalle": "Hombro: 60 → 54 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797029087.931, "tipo": "ajuste", "servo": 2, "angulos": [90.0, 43.0, 112.7, 7.0, 90.0, 82.0], "valor": 18.0, "detalle": "Codo: 20 → 18 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797029093.392, "tipo": "tope", "servo": 3, "angulos": [90.0, 43.0, 112.7, 3.0, 90.0, 82.0], "destino": [90.0, 43.0, 112.7, 3.0, 90.0, 82.0], "valor": 3.0, "detalle": "Muñeca en su tope (3°)"}
+{"t": 1797029095.91, "tipo": "ajuste", "servo": 3, "angulos": [90.0, 43.0, 112.7, 18.0, 90.0, 82.0], "valor": 29.0, "detalle": "Muñeca: 32 → 29 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797029102.818, "tipo": "ajuste", "servo": 4, "angulos": [90.0, 43.0, 112.7, 48.0, 75.0, 82.0], "valor": 19.0, "detalle": "Giro de la pinza: 14 → 19 ms/° (el voltaje cayó 421 mV)"}
+{"t": 1797029102.821, "tipo": "voltaje", "angulos": [90.0, 43.0, 112.7, 48.0, 75.0, 82.0], "vmin": 4505.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797029128.673, "tipo": "sesion", "angulos": [90.0, 43.0, 112.7, 48.0, 90.0, 22.0], "datos": {"mov_B": 7.0, "grados_B": 75.0, "mov_C": 9.0, "grados_C": 260.0, "mov_D": 4.0, "grados_D": 49.0, "tope_D": 1.0, "mov_E": 2.0, "grados_E": 30.0, "mov_F": 4.0, "grados_F": 60.0, "minutos": 5.0}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797029148.288, "tipo": "ajuste", "servo": 0, "angulos": [120.0, 43.0, 112.7, 48.0, 90.0, 22.0], "valor": 24.0, "detalle": "Base: 27 → 24 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797029218.568, "tipo": "diagnostico", "servo": 4, "angulos": [180.0, 13.0, 127.7, 48.0, 75.0, 22.0], "valor": 403.0, "detalle": "Giro de la pinza: posible bloqueo (cae 403 mV a cualquier velocidad)"}
+{"t": 1797029218.57, "tipo": "voltaje", "angulos": [180.0, 13.0, 127.7, 48.0, 75.0, 22.0], "vmin": 4523.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797029285.15, "tipo": "ajuste", "servo": 0, "angulos": [165.0, 13.0, 127.7, 48.0, 120.0, 22.0], "valor": 32.0, "detalle": "Base: 24 → 32 ms/° (el voltaje cayó 366 mV)"}
+{"t": 1797029287.932, "tipo": "ajuste", "servo": 1, "angulos": [180.0, 28.0, 127.7, 48.0, 120.0, 22.0], "valor": 60.0, "detalle": "Hombro: 54 → 60 ms/° (el voltaje cayó 439 mV)"}
+{"t": 1797029287.935, "tipo": "voltaje", "angulos": [180.0, 28.0, 127.7, 48.0, 120.0, 22.0], "vmin": 4487.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797029294.342, "tipo": "ajuste", "servo": 3, "angulos": [180.0, 13.0, 127.7, 48.0, 120.0, 22.0], "valor": 26.0, "detalle": "Muñeca: 29 → 26 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797029298.623, "tipo": "ajuste", "servo": 5, "angulos": [180.0, 13.0, 127.7, 48.0, 120.0, 37.0], "valor": 14.0, "detalle": "Pinza: 10 → 14 ms/° (el voltaje cayó 366 mV)"}
+{"t": 1797029320.864, "tipo": "conexion", "angulos": [180.0, 13.0, 127.7, 48.0, 120.0, 22.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797029350.528, "tipo": "ajuste", "servo": 4, "angulos": [180.0, 13.0, 128.0, 48.0, 105.0, 22.0], "valor": 23.0, "detalle": "Giro de la pinza: 14 → 23 ms/° (el Nano se reinició o dejó de responder)"}
+{"t": 1797029350.533, "tipo": "sin_respuesta", "angulos": [180.0, 13.0, 128.0, 48.0, 105.0, 22.0], "destino": [180.0, 13.0, 128.0, 48.0, 105.0, 22.0], "valor": 678.0, "detalle": "sin DONE tras 4357 ms (Bluetooth)"}
+{"t": 1797029356.667, "tipo": "ajuste", "servo": 4, "angulos": [180.0, 13.0, 128.0, 48.0, 90.0, 22.0], "valor": 38.0, "detalle": "Giro de la pinza: 23 → 38 ms/° (el Nano se reinició o dejó de responder)"}
+{"t": 1797029356.67, "tipo": "sin_respuesta", "angulos": [180.0, 13.0, 128.0, 48.0, 90.0, 22.0], "destino": [180.0, 13.0, 128.0, 48.0, 90.0, 22.0], "valor": 858.0, "detalle": "sin DONE tras 4717 ms (Bluetooth)"}
+{"t": 1797029362.56, "tipo": "ajuste", "servo": 5, "angulos": [180.0, 13.0, 128.0, 48.0, 75.0, 22.0], "valor": 18.0, "detalle": "Pinza: 14 → 18 ms/° (propuesta de la IA)"}
+{"t": 1797029362.6, "tipo": "conexion", "angulos": [180.0, 13.0, 128.0, 48.0, 75.0, 22.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797029389.401, "tipo": "voltaje", "angulos": [180.0, 13.0, 128.0, 48.0, 105.0, 22.0], "vmin": 4541.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797029391.149, "tipo": "voltaje", "angulos": [180.0, 13.0, 128.0, 48.0, 90.0, 22.0], "vmin": 4541.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797029391.316, "tipo": "freno", "servo": 1, "angulos": [180.0, 13.0, 128.0, 48.0, 90.0, 22.0], "destino": [180.0, 13.0, 128.0, 48.0, 75.0, 22.0], "valor": 32.2, "detalle": "En esa postura el brazo ya se quedó sin fuerza 3 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente."}
+{"t": 1797029399.254, "tipo": "freno", "servo": 1, "angulos": [180.0, 13.0, 128.0, 48.0, 90.0, 22.0], "destino": [180.0, 13.0, 128.0, 48.0, 75.0, 22.0], "valor": 32.2, "detalle": "En esa postura el brazo ya se quedó sin fuerza 3 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente."}
+{"t": 1797029428.959, "tipo": "sesion", "angulos": [180.0, 13.0, 128.0, 48.0, 90.0, 22.0], "datos": {"mov_A": 10.0, "grados_A": 150.0, "tope_A": 4.0, "mov_B": 6.0, "grados_B": 90.0, "mov_C": 5.0, "grados_C": 75.0, "mov_D": 4.0, "grados_D": 60.0, "mov_E": 17.0, "grados_E": 255.0, "mov_F": 2.0, "grados_F": 30.0, "freno_B": 3.0, "minutos": 5.0}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797029456.108, "tipo": "conexion", "angulos": [180.0, 13.0, 128.0, 48.0, 90.0, 22.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797029578.928, "tipo": "tope", "servo": 4, "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 22.0], "destino": [0.0, 0.0, 0.0, 0.0, 0.0, 22.0], "valor": 0.0, "detalle": "Giro de la pinza en su tope (0°)"}
+{"t": 1797029589.172, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 5.0, 22.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797029615.95, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 22.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797029648.295, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 22.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797029674.211, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 22.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797029778.359, "tipo": "reinicio", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 22.0], "detalle": "el Nano se reinició por caída de voltaje"}
+{"t": 1797029826.957, "tipo": "sesion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 22.0], "datos": {"tope_E": 1.0, "mov_E": 1.0, "grados_E": 5.0, "minutos": 5.0}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797029843.851, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 22.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797029885.656, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 22.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797374989.881, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 22.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797375017.825, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 22.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797375053.499, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 22.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797375150.909, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797375247.011, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797375332.675, "tipo": "tope", "servo": 3, "angulos": [0.0, 0.0, 0.0, 3.0, 0.0, 10.0], "destino": [0.0, 0.0, 0.0, 3.0, 0.0, 10.0], "valor": 3.0, "detalle": "Muñeca en su tope (3°)"}
+{"t": 1797375345.002, "tipo": "tope", "servo": 4, "angulos": [0.0, 0.0, 0.0, 23.0, 0.0, 10.0], "destino": [0.0, 0.0, 0.0, 23.0, 0.0, 10.0], "valor": 0.0, "detalle": "Giro de la pinza en su tope (0°)"}
+{"t": 1797375365.239, "tipo": "ajuste", "servo": 2, "angulos": [0.0, 0.0, 15.0, 23.0, 45.0, 10.0], "valor": 24.0, "detalle": "Codo: 18 → 24 ms/° (el voltaje cayó 383 mV)"}
+{"t": 1797375365.24, "tipo": "voltaje", "angulos": [0.0, 0.0, 15.0, 23.0, 45.0, 10.0], "vmin": 4541.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797375367.785, "tipo": "tope", "servo": 2, "angulos": [0.0, 0.0, 3.0, 23.0, 45.0, 10.0], "destino": [0.0, 0.0, 3.0, 23.0, 45.0, 10.0], "valor": 3.0, "detalle": "Codo en su tope (3°)"}
+{"t": 1797375373.227, "tipo": "tope", "servo": 2, "angulos": [0.0, 0.0, 3.0, 23.0, 45.0, 10.0], "destino": [0.0, 0.0, 3.0, 23.0, 45.0, 10.0], "valor": 3.0, "detalle": "Codo en su tope (3°)"}
+{"t": 1797375381.961, "tipo": "tope", "servo": 1, "angulos": [0.0, 3.0, 8.0, 23.0, 45.0, 10.0], "destino": [0.0, 3.0, 8.0, 23.0, 45.0, 10.0], "valor": 3.0, "detalle": "Hombro en su tope (3°)"}
+{"t": 1797375382.96, "tipo": "freno", "servo": 1, "angulos": [0.0, 3.0, 8.0, 23.0, 45.0, 10.0], "destino": [0.0, 8.0, 8.0, 23.0, 45.0, 10.0], "valor": 14.35, "detalle": "En esa postura el brazo ya se quedó sin fuerza 4 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente."}
+{"t": 1797375387.098, "tipo": "tope", "servo": 0, "angulos": [0.0, 3.0, 8.0, 23.0, 45.0, 10.0], "destino": [0.0, 3.0, 8.0, 23.0, 45.0, 10.0], "valor": 0.0, "detalle": "Base en su tope (0°)"}
+{"t": 1797375395.418, "tipo": "freno", "servo": 1, "angulos": [10.0, 3.0, 8.0, 23.0, 45.0, 10.0], "destino": [10.0, 8.0, 8.0, 23.0, 45.0, 10.0], "valor": 14.35, "detalle": "En esa postura el brazo ya se quedó sin fuerza 4 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente."}
+{"t": 1797375399.519, "tipo": "freno", "servo": 1, "angulos": [10.0, 3.0, 8.0, 23.0, 45.0, 10.0], "destino": [10.0, 8.0, 8.0, 23.0, 45.0, 10.0], "valor": 14.35, "detalle": "En esa postura el brazo ya se quedó sin fuerza 4 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente."}
+{"t": 1797375456.17, "tipo": "tope", "servo": 1, "angulos": [10.0, 3.0, 8.0, 23.0, 45.0, 10.0], "destino": [10.0, 3.0, 8.0, 23.0, 45.0, 10.0], "valor": 3.0, "detalle": "Hombro en su tope (3°)"}
+{"t": 1797375461.271, "tipo": "ajuste", "servo": 2, "angulos": [10.0, 3.0, 13.0, 23.0, 45.0, 10.0], "valor": 32.0, "detalle": "Codo: 24 → 32 ms/° (el voltaje cayó 346 mV)"}
+{"t": 1797375484.721, "tipo": "tope", "servo": 1, "angulos": [0.0, 3.0, 8.0, 23.0, 45.0, 10.0], "destino": [0.0, 3.0, 8.0, 23.0, 45.0, 10.0], "valor": 3.0, "detalle": "Hombro en su tope (3°)"}
+{"t": 1797375489.234, "tipo": "freno", "servo": 1, "angulos": [0.0, 3.0, 8.0, 23.0, 45.0, 10.0], "destino": [0.0, 4.0, 8.0, 23.0, 45.0, 10.0], "valor": 15.37, "detalle": "En esa postura el brazo ya se quedó sin fuerza 4 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente."}
+{"t": 1797375509.956, "tipo": "diagnostico", "servo": 2, "angulos": [0.0, 3.0, 24.0, 23.0, 45.0, 10.0], "valor": 364.0, "detalle": "Codo: posible bloqueo (cae 364 mV a cualquier velocidad)"}
+{"t": 1797375522.596, "tipo": "freno", "servo": 1, "angulos": [0.0, 3.0, 9.0, 23.0, 45.0, 10.0], "destino": [0.0, 3.0, 9.0, 8.0, 45.0, 10.0], "valor": 15.41, "detalle": "En esa postura el brazo ya se quedó sin fuerza 9 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente."}
+{"t": 1797375536.103, "tipo": "sesion", "angulos": [0.0, 3.0, 9.0, 38.0, 45.0, 10.0], "datos": {"mov_D": 5.0, "grados_D": 42.0, "tope_D": 2.0, "tope_E": 1.0, "mov_E": 5.0, "grados_E": 75.0, "mov_F": 2.0, "grados_F": 30.0, "mov_C": 10.0, "grados_C": 103.0, "tope_C": 4.0, "mov_B": 1.0, "grados_B": 3.0, "tope_B": 4.0, "freno_B": 5.0, "tope_A": 1.0, "mov_A": 4.0, "grados_A": 20.0, "minutos": 10.0}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797375536.198, "tipo": "tope", "servo": 5, "angulos": [0.0, 3.0, 9.0, 38.0, 45.0, 10.0], "destino": [0.0, 3.0, 9.0, 38.0, 45.0, 10.0], "valor": 10.0, "detalle": "Pinza en su tope (10°)"}
+{"t": 1797375605.184, "tipo": "conexion", "angulos": [0.0, 3.0, 9.0, 38.0, 45.0, 40.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797375836.602, "tipo": "sesion", "angulos": [0.0, 3.0, 9.0, 38.0, 45.0, 40.0], "datos": {"tope_F": 1.0, "mov_F": 2.0, "grados_F": 30.0, "minutos": 5.0}, "detalle": "sin brazo"}
+{"t": 1797377028.789, "tipo": "conexion", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797377042.186, "tipo": "reinicio", "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "detalle": "el Nano se reinició por caída de voltaje"}
+{"t": 1797377085.593, "tipo": "ajuste", "servo": 0, "angulos": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "valor": 29.0, "detalle": "Base: 32 → 29 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797377086.965, "tipo": "freno", "servo": 1, "angulos": [0.0, 15.0, 0.0, 0.0, 0.0, 10.0], "destino": [0.0, 0.0, 0.0, 0.0, 0.0, 10.0], "valor": 14.17, "detalle": "Esa postura no es segura: el hombro (B) quedaría a menos de 3° de su tope."}
+{"t": 1797377091.42, "tipo": "ajuste", "servo": 2, "angulos": [0.0, 15.0, 15.0, 0.0, 0.0, 10.0], "valor": 32.0, "detalle": "Codo: 24 → 32 ms/° (el voltaje cayó 393 mV)"}
+{"t": 1797377091.421, "tipo": "voltaje", "angulos": [0.0, 15.0, 15.0, 0.0, 0.0, 10.0], "vmin": 4541.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797377091.425, "tipo": "freno", "servo": 2, "angulos": [0.0, 15.0, 15.0, 0.0, 0.0, 10.0], "destino": [0.0, 15.0, 0.0, 0.0, 0.0, 10.0], "valor": 7.1, "detalle": "Esa postura no es segura: el codo (C) quedaría a menos de 3° de su tope."}
+{"t": 1797377094.439, "tipo": "freno", "servo": 1, "angulos": [0.0, 15.0, 15.0, 0.0, 0.0, 10.0], "destino": [0.0, 15.0, 15.0, 15.0, 0.0, 10.0], "valor": 13.69, "detalle": "En esa postura el brazo ya se quedó sin fuerza 3 veces (se reinició o cayó el voltaje). Elige otra o mejora la fuente."}
+{"t": 1797377103.256, "tipo": "ajuste", "servo": 4, "angulos": [0.0, 15.0, 15.0, 0.0, 0.0, 10.0], "valor": 50.0, "detalle": "Giro de la pinza: 38 → 50 ms/° (el voltaje cayó 393 mV)"}
+{"t": 1797377103.258, "tipo": "voltaje", "angulos": [0.0, 15.0, 15.0, 0.0, 0.0, 10.0], "vmin": 4541.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797377104.629, "tipo": "ajuste", "servo": 5, "angulos": [0.0, 15.0, 15.0, 0.0, 0.0, 25.0], "valor": 24.0, "detalle": "Pinza: 18 → 24 ms/° (el voltaje cayó 447 mV)"}
+{"t": 1797377104.631, "tipo": "voltaje", "angulos": [0.0, 15.0, 15.0, 0.0, 0.0, 25.0], "vmin": 4487.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797377106.008, "tipo": "voltaje", "angulos": [0.0, 15.0, 15.0, 0.0, 0.0, 10.0], "vmin": 4487.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797377120.605, "tipo": "sesion", "angulos": [0.0, 15.0, 15.0, 0.0, 0.0, 10.0], "datos": {"mov_A": 2.0, "grados_A": 30.0, "mov_B": 1.0, "grados_B": 15.0, "freno_B": 2.0, "mov_C": 1.0, "grados_C": 15.0, "freno_C": 1.0, "mov_E": 2.0, "grados_E": 30.0, "mov_F": 2.0, "grados_F": 30.0, "minutos": 5.0}, "detalle": "brazo real (Bluetooth)"}
+{"t": 1797377155.996, "tipo": "ajuste", "servo": 4, "angulos": [0.0, 15.0, 15.0, 0.0, 90.0, 10.0], "valor": 60.0, "detalle": "Giro de la pinza: 50 → 60 ms/° (el Nano se reinició o dejó de responder)"}
+{"t": 1797377155.998, "tipo": "sin_respuesta", "angulos": [0.0, 15.0, 15.0, 0.0, 90.0, 10.0], "destino": [0.0, 15.0, 15.0, 0.0, 90.0, 10.0], "valor": 4833.0, "detalle": "sin DONE tras 12667 ms (Bluetooth)"}
+{"t": 1797377164.36, "tipo": "conexion", "angulos": [0.0, 90.0, 15.0, 0.0, 90.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797377179.576, "tipo": "reinicio", "angulos": [0.0, 15.0, 15.0, 0.0, 0.0, 10.0], "vmin": 4487.0, "detalle": "el Nano se reinició por caída de voltaje"}
+{"t": 1797377206.156, "tipo": "conexion", "angulos": [0.0, 15.0, 15.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797377232.464, "tipo": "conexion", "angulos": [0.0, 15.0, 15.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797377276.709, "tipo": "conexion", "angulos": [0.0, 15.0, 15.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797377323.768, "tipo": "conexion", "angulos": [6.0, 15.0, 15.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797377348.47, "tipo": "conexion", "angulos": [1.0, 15.0, 15.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797377388.834, "tipo": "conexion", "angulos": [1.0, 15.0, 15.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797377420.356, "tipo": "sesion", "angulos": [1.0, 15.0, 15.0, 0.0, 0.0, 10.0], "datos": {"mov_E": 1.0, "grados_E": 90.0, "mov_B": 1.0, "grados_B": 75.0, "mov_C": 1.0, "grados_C": 75.0, "mov_D": 1.0, "grados_D": 90.0, "mov_A": 1.0, "grados_A": 5.0, "minutos": 5.0}, "detalle": "sin brazo"}
+{"t": 1797377577.29, "tipo": "conexion", "angulos": [1.0, 15.0, 15.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797377607.878, "tipo": "ajuste", "servo": 1, "angulos": [11.0, 30.0, 15.0, 0.0, 0.0, 10.0], "valor": 54.0, "detalle": "Hombro: 60 → 54 ms/° (6 movimientos seguidos sin forzarse)"}
+{"t": 1797377618.572, "tipo": "ajuste", "servo": 2, "angulos": [11.0, 45.0, 25.0, 0.0, 0.0, 10.0], "valor": 43.0, "detalle": "Codo: 32 → 43 ms/° (el voltaje cayó 435 mV)"}
+{"t": 1797377618.574, "tipo": "voltaje", "angulos": [11.0, 45.0, 25.0, 0.0, 0.0, 10.0], "vmin": 4505.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797377620.032, "tipo": "voltaje", "angulos": [11.0, 45.0, 30.0, 0.0, 0.0, 10.0], "vmin": 4505.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797377621.125, "tipo": "diagnostico", "servo": 2, "angulos": [11.0, 45.0, 35.0, 0.0, 0.0, 10.0], "valor": 435.0, "detalle": "Codo: posible bloqueo (cae 435 mV a cualquier velocidad)"}
+{"t": 1797377621.126, "tipo": "voltaje", "angulos": [11.0, 45.0, 35.0, 0.0, 0.0, 10.0], "vmin": 4505.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797377622.222, "tipo": "voltaje", "angulos": [11.0, 45.0, 40.0, 0.0, 0.0, 10.0], "vmin": 4505.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797377623.357, "tipo": "voltaje", "angulos": [11.0, 45.0, 45.0, 0.0, 0.0, 10.0], "vmin": 4505.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797377624.503, "tipo": "voltaje", "angulos": [11.0, 45.0, 50.0, 0.0, 0.0, 10.0], "vmin": 4523.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797377625.66, "tipo": "voltaje", "angulos": [11.0, 45.0, 55.0, 0.0, 0.0, 10.0], "vmin": 4541.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797377628.405, "tipo": "voltaje", "angulos": [11.0, 45.0, 60.0, 0.0, 0.0, 10.0], "vmin": 4523.0, "detalle": "caída de voltaje al moverse"}
+{"t": 1797377675.942, "tipo": "conexion", "angulos": [11.0, 45.0, 60.0, 0.0, 0.0, 10.0], "detalle": "se cortó Bluetooth"}
+{"t": 1797377720.593, "tipo": "sesion", "angulos": [11.0, 45.0, 60.0, 0.0, 0.0, 10.0], "datos": {"mov_A": 2.0, "grados_A": 10.0, "mov_B": 6.0, "grados_B": 30.0, "mov_C": 9.0, "grados_C": 45.0, "minutos": 5.0}, "detalle": "sin brazo"}

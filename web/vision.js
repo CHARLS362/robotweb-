@@ -190,7 +190,19 @@ function setDroidHint(msg, isError = false) {
   if (el.droidHint.textContent === msg) return;
   el.droidHint.textContent = msg;
   el.droidHint.classList.toggle('is-error', isError);
-  if (isError) log(msg, 'err');
+  // El mismo aviso no se repite en el log más de una vez cada 10 min (antes llenaba el log cada minuto,
+  // porque entre búsqueda y búsqueda el texto cambiaba a «Buscando…» y volvía).
+  if (isError) {
+    let seen = {};
+    try { seen = JSON.parse(localStorage.getItem('robotarm_hint_log') || '{}'); } catch (_) {}
+    const key = msg.replace(/\d+/g, '#').slice(0, 80), now = Date.now();
+    if (!seen[key] || now - seen[key] > 600000) {
+      log(msg, 'err');
+      seen[key] = now;
+      for (const k in seen) if (now - seen[k] > 3600000) delete seen[k];
+      try { localStorage.setItem('robotarm_hint_log', JSON.stringify(seen)); } catch (_) {}
+    }
+  }
 }
 
 // DroidCam. Con servidor.py: fotograma a fotograma por /cam/frame.jpg (mismo origen, se leen los
@@ -334,6 +346,10 @@ function detectObjects(img) {
 
   // Componentes conectados: cada mancha de un color es un objeto distinto.
   const minArea = Math.max(8, Math.round(N * 0.0007));
+  // Una pieza nunca ocupa más del 6 % de la imagen: una mancha mayor es el fondo (una mesa roja,
+  // una pared) y se ignora, avisando para que se ponga una hoja blanca debajo.
+  const maxArea = Math.round(N * 0.06);
+  const big = new Set();
   const comps = [];
   const stack = vis.stack;
   for (let i = 0; i < N; i++) {
@@ -357,9 +373,11 @@ function detectObjects(img) {
     // huecas: ocupan poco de su rectángulo o son muy alargadas, y se descartan.
     const bw = x1 - x0 + 1, bh = y1 - y0 + 1;
     const fill = area / (bw * bh), elong = Math.max(bw, bh) / Math.min(bw, bh);
+    if (area > maxArea) { big.add(prepared[k].t.adj); continue; }
     if (area >= minArea && fill >= 0.35 && elong <= 5) comps.push({ k, area, sx, sy, sxx, syy, sxy, x0, y0, x1, y1, pts });
   }
   comps.sort((a, b) => b.area - a.area);
+  vis.bigColor = big.size ? [...big].join(' y ') : '';
 
   const f = vis.w / sw;
   const prev = vis.objects;
@@ -873,7 +891,9 @@ async function droidSearch(manual) {
     const j = await r.json();
     const hit = (j.encontrados || [])[0];
     droidFind.fails = hit ? 0 : droidFind.fails + 1;
-    if (!hit) {
+    if (!hit && performance.now() - (vis.cam.lastFrameAt || 0) < 4000) {
+      droidFind.fails = 0;   // la cámara volvió mientras se buscaba: no hay nada que avisar
+    } else if (!hit) {
       setDroidHint(`No encontré DroidCam en la red (${(j.redes || []).join(', ') || 'sin red'}). Abre la app en el celular, deja la pantalla encendida y comprueba que esté en la misma Wi-Fi que el PC.`, true);
     } else if (hit.ip === antes) {
       if (manual) setDroidHint(`El celular sigue en ${antes}. Si no se ve, cierra y abre la app DroidCam.`);

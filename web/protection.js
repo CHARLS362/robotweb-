@@ -57,7 +57,14 @@ function checkPose(angles, payloadG = 0) {
   const names = { 1: 'el hombro (B)', 2: 'el codo (C)', 3: 'la muñeca (D)' };
   for (const i of [1, 2, 3]) {
     const a = AXES[i];
-    if (angles[i] < a.min + c.jointMarginDeg || angles[i] > a.max - c.jointMarginDeg) {
+    const cur = (typeof state !== 'undefined' && state.angles) ? state.angles[i] : angles[i];
+    const tooLow = angles[i] < a.min + c.jointMarginDeg;
+    const tooHigh = angles[i] > a.max - c.jointMarginDeg;
+    // Permitir si el eje ya estaba en esa zona (ej. pose de montaje 0°) y no se acerca más al tope
+    if (tooLow && angles[i] < cur - 0.1) {
+      return { ok: false, reason: `${names[i]} quedaría a menos de ${c.jointMarginDeg}° de su tope` };
+    }
+    if (tooHigh && angles[i] > cur + 0.1) {
       return { ok: false, reason: `${names[i]} quedaría a menos de ${c.jointMarginDeg}° de su tope` };
     }
   }

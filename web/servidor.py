@@ -155,7 +155,9 @@ class CamHub:
         text = str(getattr(exc, "reason", "") or exc)
         low = text.lower()
         if "timed out" in low or "timeout" in low:
-            return "el celular no responde: abre DroidCam, deja la pantalla encendida y revisa que esté en la misma Wi-Fi"
+            return ("el celular no responde: abre DroidCam, deja la pantalla encendida y revisa que esté en la misma Wi-Fi. "
+                    "Si ya lo está y sigue sin responder, esa Wi-Fi bloquea la conexión entre aparatos (pasa en redes de "
+                    "universidades o empresas): conecta el PC al punto de acceso del celular y usa la IP que muestre DroidCam")
         if "refused" in low or "10061" in low:
             return "el celular rechaza la conexión: abre la app DroidCam"
         if "unreachable" in low or "10065" in low or "10051" in low:
@@ -255,13 +257,29 @@ def _probe(ip, port):
 
 def find_droidcam(port=4747, prefer=None):
     nets, mine = local_networks()
+    # En redes grandes (por ejemplo 255.255.128.0) el celular puede estar en otra "/24" que el PC:
+    # se revisa también la /24 de la IP de antes si es de la misma red (mismos dos primeros números).
+    if prefer:
+        try:
+            pa = ipaddress.ip_address(prefer)
+            if pa.is_private and any(str(m).split(".")[:2] == prefer.split(".")[:2] for m in mine):
+                n24 = ipaddress.ip_network(f"{prefer}/24", strict=False)
+                if n24 not in nets:
+                    nets.append(n24)
+        except ValueError:
+            pass
     hosts = []
     for net in nets:
         hosts += [str(h) for h in net.hosts() if str(h) not in mine]
     if prefer in hosts:  # primero la IP de antes
         hosts.remove(prefer)
         hosts.insert(0, prefer)
-    found = []
+    # DroidCam acepta una sola conexión: la cámara que ya se está mirando no respondería a la
+    # búsqueda, así que se da por encontrada si su conexión está recibiendo imágenes.
+    with HUB_LOCK:
+        live = [h.ip for (h_ip, h_port), h in HUBS.items() if h_port == port and h.connected and not h.stopped]
+    found = [{"ip": ip, "verificado": True} for ip in live]
+    hosts = [h for h in hosts if h not in live]
     with concurrent.futures.ThreadPoolExecutor(max_workers=64) as ex:
         for res in ex.map(lambda h: _probe(h, port), hosts):
             if res:
@@ -271,30 +289,33 @@ def find_droidcam(port=4747, prefer=None):
 
 
 HUB_LOCK = threading.Lock()
-HUB = None
+# Una conexión por cámara. Antes había una sola para todo el servidor: si dos pestañas (o una IP
+# vieja guardada) pedían cámaras distintas, cada petición cortaba la conexión de la otra antes de
+# que llegara la primera imagen y la cámara nunca se veía ("conectada a ..." cada 1,5 s).
+# Cada conexión se suelta sola cuando nadie la mira durante IDLE_RELEASE_S.
+HUBS = {}
 
 
 def get_hub(ip, port, create=True):
-    """Hub de la cámara pedida. Si se pide otra cámara, la anterior se suelta."""
-    global HUB
+    """Conexión con la cámara pedida (se crea si no existe y create=True)."""
     with HUB_LOCK:
-        if HUB and (HUB.ip, HUB.port) == (ip, port) and not HUB.stopped:
-            return HUB
-        if not create:
-            return None
-        if HUB:
-            HUB.stop()
-        HUB = CamHub(ip, port)
-        return HUB
+        for key in [k for k, h in HUBS.items() if h.stopped]:
+            del HUBS[key]
+        hub = HUBS.get((ip, port))
+        if hub or not create:
+            return hub
+        hub = HUBS[(ip, port)] = CamHub(ip, port)
+        return hub
 
 
-def release_hub():
-    global HUB
+def release_hub(ip=None, port=None):
+    """Suelta una cámara concreta, o todas si no se indica cuál."""
     with HUB_LOCK:
-        if HUB:
-            log(f"cámara {HUB.ip}:{HUB.port} liberada desde la web")
-            HUB.stop()
-            HUB = None
+        for key, hub in list(HUBS.items()):
+            if ip is None or key == (ip, port):
+                log(f"cámara {hub.ip}:{hub.port} liberada desde la web")
+                hub.stop()
+                del HUBS[key]
 
 
 class Handler(http.server.SimpleHTTPRequestHandler):
@@ -325,8 +346,11 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                     port = 4747
                 prefer = q.get("antes", [""])[0] or None
                 res = find_droidcam(port, prefer)
-                log(f"búsqueda de DroidCam en {', '.join(res['redes']) or 'ninguna red'}: "
-                    f"{', '.join(r['ip'] for r in res['encontrados']) or 'no encontrada'}")
+                scan_msg = (f"búsqueda de DroidCam en {', '.join(res['redes']) or 'ninguna red'}: "
+                            f"{', '.join(r['ip'] for r in res['encontrados']) or 'no encontrada'}")
+                if res["encontrados"] or getattr(Handler, "_last_scan_msg", None) != scan_msg:
+                    Handler._last_scan_msg = scan_msg
+                    log(scan_msg)
                 return self.send_json(res)
             if path.startswith("/droidcam/"):
                 return self.cam_mjpeg()
@@ -408,6 +432,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 return self.send_json(salud_backend.save_ajuste(body))
             if path == "/api/salud/log" and body is not None:
                 return self.send_json(salud_backend.append_log(body.get("lineas")))
+            if path == "/api/salud/vista" and body is not None:
+                return self.send_json(salud_backend.save_vista(body))
             if path == "/api/salud/borrar" and body is not None:
                 return self.send_json(salud_backend.clear_events())
         except salud_backend.SaludError as exc:

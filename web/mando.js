@@ -56,8 +56,8 @@ function mandoPanel() {
         ${state.connError ? `<p class="op-msg op-msg-error">${esc(state.connError)}</p>` : ''}</div>`
     : md.busy ? '<p class="md-status">Moviendo…</p>' : '';
   const status = '';
-  const chips = MD_PARTS.map(q => `<button type="button" class="md-chip${q.i === md.sel ? ' is-sel' : ''}" data-md-sel="${q.i}" aria-pressed="${q.i === md.sel}">
-      <span class="md-chip-code">${AXES[q.i].code}</span>${esc(q.name)}<small class="md-chip-pin" title="Pin del Nano">D${AXES[q.i].pin}</small><output id="mdChip${q.i}">–</output></button>`).join('');
+  const chips = MD_PARTS.map(q => `<button type="button" class="md-chip${q.i === md.sel ? ' is-sel' : ''}" data-md-sel="${q.i}" aria-pressed="${q.i === md.sel}" aria-label="${AXES[q.i].code} ${esc(q.name)}, pin D${AXES[q.i].pin}">
+      <span class="md-chip-code">${AXES[q.i].code}</span><span class="md-chip-name">${esc(q.name)}</span><small class="md-chip-pin" title="Pin del Nano donde está enchufado">pin D${AXES[q.i].pin}</small><output id="mdChip${q.i}">–</output></button>`).join('');
   const steps = MD_STEPS.map(([v, t, s]) => `<button type="button" class="md-step${md.step === v ? ' is-sel' : ''}" data-md-step="${v}" aria-pressed="${md.step === v}">${t} <small>${s}</small></button>`).join('');
   return `<section class="op-step md-box" aria-label="Mover el brazo">
     <h3><span class="op-num">✥</span>Mover el brazo</h3>

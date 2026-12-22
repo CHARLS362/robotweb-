@@ -43,10 +43,11 @@
           <button class="tab-btn active" data-tab="tab-joints">Por articulación</button>
           <button class="tab-btn" data-tab="tab-cartesian">Por coordenadas</button>
           <button class="tab-btn" data-tab="tab-cal">Calibración</button>
+          <button class="tab-btn" data-tab="tab-esquema">Esquema 24G6</button>
         </div>
         <div class="speed-box">
-          <label for="speedSlider" title="Milisegundos por grado: menor = más rápido">Vel: <strong id="speedLabel">15 ms/°</strong></label>
-          <input type="range" id="speedSlider" min="3" max="50" value="15" />
+          <label for="speedSlider" title="Milisegundos por grado: menor = más rápido">Vel: <strong id="speedLabel">22 ms/°</strong></label>
+          <input type="range" id="speedSlider" min="3" max="50" value="22" />
         </div>
       </div>
 
@@ -91,6 +92,11 @@
         </div>
       </div>
 
+      <!-- Pestaña 4: Esquema de Armado, Cableado y Protección Anti-Pico -->
+      <div class="tab-content" id="tab-esquema">
+        <div id="esquemaPanel" class="cal-box"></div>
+      </div>
+
       <div class="keyboard-hint">
         <strong>Teclado</strong>
         <span><code>Q/A</code> Base</span>
@@ -115,6 +121,7 @@
         <img id="ipCamImg" alt="" hidden />
         <canvas id="visionCanvas" width="640" height="360" aria-label="Imagen en vivo de la cámara del celular con las piezas detectadas"></canvas>
       </div>
+      <section class="consola" id="consola" aria-label="Consola de control"></section>
       <div class="vision-readout" id="visionReadout" aria-live="polite">Enciende la cámara para que el brazo vea la mesa.</div>
       <div class="object-list" id="objectList"></div>
 
@@ -152,6 +159,7 @@
 
     <!-- Modo simple: pasos guiados junto a la cámara -->
     <aside class="panel op-panel" id="opPanel" aria-label="Pasos para operar el brazo">
+      <nav class="op-nav" id="opNav" aria-label="Menú del brazo"></nav>
       <div id="opBody" aria-live="polite"></div>
       <section class="ai-box" aria-label="Asistente con IA">
         <div class="ai-head">
@@ -437,7 +445,12 @@
   <script src="autoajuste.js"></script>
   <script src="diagnostico.js"></script>
   <script src="ceros.js"></script>
+  <script src="tareas.js"></script>
   <script src="ai.js"></script>
   <script src="mapa.js"></script>
+  <script src="observador.js"></script>
+  <script src="consola.js"></script>
+  <script src="menu.js"></script>
+  <script src="esquema.js"></script>
 </body>
 </html>

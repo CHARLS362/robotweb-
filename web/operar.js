@@ -520,15 +520,16 @@ function stepArm() {
       <button class="btn btn-secondary" data-act="sim">Probar sin brazo</button></div>` };
   }
   if (state.armed === null) return { active: true, body: `<p class="op-progress">Conectado. Leyendo el estado del brazo…</p>${state.connError ? `<p class="op-msg op-msg-error">${esc(state.connError)}</p>` : ''}` };
+  if (op.arming) return { active: true, body: `<p class="op-progress">Activando los servos uno por uno… espera un segundo y no pulses otra vez.</p>` };
   if (state.armed === false) {
     if (!op.pose) op.pose = state.angles.map(v => Math.round(v));
     const inputs = op.pose.map((v, i) => `<label class="op-angle">${['Base', 'Hombro', 'Codo', 'Muñeca', 'Giro pinza', 'Pinza'][i]}
       <input type="number" data-pose="${i}" value="${v}" min="${AXES[i].min}" max="${AXES[i].max}" step="1" /></label>`).join('');
     const last = state.angles.map(v => Math.round(v)).join('°, ') + '°';
-    return { active: true, body: `<p>Los servos están dormidos y sin fuerza. <strong>¿En qué postura está el brazo ahora?</strong> Así se activan sin saltar.</p>
+    return { active: true, body: `${op.armFail ? `<p class="op-msg op-msg-error">${esc(op.armFail)}</p>` : ''}<p>Los servos están dormidos y sin fuerza. <strong>¿En qué postura está el brazo ahora?</strong> Así se activan sin saltar.</p>
       <div class="op-actions op-actions-col">
         <button class="btn btn-secondary" data-act="poseLast">Como lo dejó la última vez <small>${esc(last)}</small></button>
-        <button class="btn btn-secondary" data-act="poseAssembly">Plegado en la pose de montaje <small>todos a 0°</small></button>
+        <button class="btn btn-secondary" data-act="poseAssembly">Plegado en la pose de montaje <small>todos a 0°: solo si está plegado en «C» de verdad</small></button>
       </div>
       <details class="op-pose"><summary>Otra postura: indicar los ángulos</summary>
         <div class="op-angles">${inputs}</div>
@@ -539,20 +540,65 @@ function stepArm() {
     <button class="btn btn-secondary btn-small" data-act="relax">Soltar servos</button>` };
 }
 
-function armAt(angles) {
+// Activar: se declara la postura, se espera la respuesta y luego ARM (enviados juntos llegaban
+// cortados: "ERR,CMD,AR"). Mientras el Nano activa los servos (≈1 s) no se repite la orden.
+async function armAt(angles) {
   const a = angles.map((v, i) => Math.max(AXES[i].min, Math.min(AXES[i].max, Math.round(Number(v)))));
   if (a.some(v => !Number.isFinite(v))) return say('Revisa los ángulos: hay alguno vacío.', 'error');
-  sendCommand(`POSE,${a.join(',')}`);
-  sendCommand('ARM');
+  if (op.arming && performance.now() - op.arming.t < 6000) return;
+  op.arming = { t: performance.now(), a };
+  op.armFail = null;
+  render(true);
+  await sendCommand(`POSE,${a.join(',')}`);
+  await sleep(300);
+  await sendCommand('ARM');
   op.pose = null;
-  log(`Servos activados en ${a.join('°, ')}°.`, 'rx');
+  log(`Activando servos en ${a.join('°, ')}°…`, 'rx');
+  setTimeout(() => {
+    if (!op.arming || performance.now() - op.arming.t < 5900) return;
+    op.arming = null;
+    if (state.connected && state.armed !== true) op.armFail = 'El brazo no confirmó que los servos estén activos. Revisa que la fuente esté encendida y vuelve a intentarlo una vez.';
+    render(true);
+  }, 6000);
+}
+
+// Vigila la respuesta del Nano mientras se activan los servos.
+function opArmWatch(line) {
+  if (!op.arming) return;
+  if (/^OK,/.test(line) && line.split(',')[8] === '1') {
+    log(`Servos activos en ${op.arming.a.join('°, ')}°.`, 'rx');
+    op.arming = null; op.armFail = null; render(true);
+  } else if (/INFO,RST/.test(line)) {
+    op.arming = null;
+    op.armFail = 'El Nano se reinició al activar los servos: el voltaje se cayó (la fuente no dio corriente suficiente). '
+      + 'Pasa cuando el brazo NO estaba en la postura elegida y todos los servos saltan a la vez, o cuando la fuente es débil. '
+      + 'Elige «Como lo dejó la última vez» o escribe los ángulos reales, y usa una fuente de 5–6 V y al menos 3 A solo para los servos. '
+      + 'No pulses varias veces: cada intento vuelve a hacer saltar el brazo.';
+    log('El Nano se reinició al activar los servos (caída de voltaje).', 'err');
+    render(true);
+  }
+}
+{
+  const _hdlOp = handleDeviceLine;
+  handleDeviceLine = function (line) { _hdlOp(line); try { opArmWatch(String(line).trim()); } catch (_) {} };
 }
 
 function stepCamera() {
   const [st, text] = cameraState(performance.now());
   const live = st === 'live';
   let body;
-  if (live) body = `<p class="op-ok">${esc(text)}</p>`;
+  if (live) {
+    body = `<p class="op-ok">${esc(text)}</p>`;
+    if (vis.bigColor) body += `<p class="op-msg op-msg-error">Se ve una zona ${esc(vis.bigColor)} muy grande (¿la mesa o la pared?). Se ignora, pero una pieza de ese color sobre ella no se distinguiría: pon una hoja blanca o cartulina clara debajo de las piezas.</p>`;
+    body += `<details class="op-settings"><summary>Cómo colocar el celular para el modo automático</summary>
+      <ol class="op-list">
+        <li><strong>Desde arriba, mirando hacia abajo</strong>, a unos 40–50 cm de la mesa, en horizontal y fijo (soporte o trípode). De lado o en la mano no sirve: la posición de las piezas sale mal.</li>
+        <li>Que se vean <strong>la base del brazo y toda la zona de piezas</strong> (unos 30 × 25 cm delante del brazo).</li>
+        <li><strong>Fondo claro y liso</strong>: una hoja blanca A3 o cartulina. La mesa roja se confunde con las piezas rojas.</li>
+        <li>Luz pareja, sin sombras fuertes ni reflejos. Piezas rojas, verdes, azules o amarillas de 2–3 cm.</li>
+        <li>No muevas el celular después de «Ubicar el brazo»: si se mueve, hay que ubicarlo otra vez.</li>
+      </ol></details>`;
+  }
   else {
     const err = vis.cam.error ? `<p class="op-note">${esc(vis.cam.error)}</p>` : '';
     body = `<p>${esc(text)}. Abre DroidCam en el celular y deja la pantalla encendida; se conecta sola.</p>${err}
@@ -742,8 +788,13 @@ async function jointRun(fn) {
 
 function jointWiggleSteps(i) {
   const a = AXES[i], v = state.angles[i];
-  const d = v + 15 <= a.max ? 15 : -15;   // hacia el lado con espacio libre
-  return [v + d, v];
+  const margin = ([1, 2, 3].includes(i) && typeof protect !== 'undefined') ? (protect.cfg.jointMarginDeg || 3) : 0;
+  const safeMin = a.min + margin;
+  const safeMax = a.max - margin;
+  const d = v + 15 <= safeMax ? 15 : -15;   // hacia el lado con espacio libre
+  const target = Math.max(safeMin, Math.min(safeMax, v + d));
+  const back = Math.max(safeMin, Math.min(safeMax, v));
+  return [target, back];
 }
 
 async function jointWiggle(i) {
@@ -774,12 +825,12 @@ function render(force) {
   const objH = numVal('stkObjH', 22);
   // Cada bloque se redibuja por separado y solo si cambió: así el dibujo del brazo
   // no se borra cada vez que cambia otra cosa (por ejemplo, las barras de salud).
-  const parts = [card(1, 'Brazo', s0), typeof mandoPanel === 'function' ? mandoPanel() : '', card(2, 'Cámara', s1),
+  const parts = [card(1, 'Brazo', s0), typeof mandoPanel === 'function' ? mandoPanel() : '', typeof tareasPanel === 'function' ? tareasPanel() : '', card(2, 'Cámara', s1),
     card(3, 'Ubicar el brazo', s2, locMsg), card(4, 'Tarea', s3), typeof saludPanel === 'function' ? saludPanel() : '',
     `<details class="op-settings"><summary>Medidas de las piezas</summary>
       <label class="op-field">Alto de las piezas <input type="number" id="opObjH" value="${objH}" min="6" max="80" step="1" /> mm</label>
       <p class="op-note">El brazo baja a media altura de la pieza para agarrarla y apila sumando este alto.</p>
-    </details>`, learnPanel(), typeof calibPanel === 'function' ? calibPanel() : ''];
+    </details>`, learnPanel(), typeof calibPanel === 'function' ? calibPanel() : '', typeof obsPanel === 'function' ? obsPanel() : ''];
   if (opEl.body.children.length !== parts.length || !opEl.body.firstElementChild?.hasAttribute('data-part')) {
     opEl.body.innerHTML = parts.map((_, k) => `<div data-part="${k}" class="op-part"></div>`).join('');
     lastParts = [];

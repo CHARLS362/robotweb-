@@ -138,9 +138,9 @@ const uint8_t MAGIC_CAL = 0xA6, MAGIC_LIM = 0xB1, MAGIC_POSE = 0xC3;
 
 // Movimiento
 const uint8_t TICK_MS = 10;
-const float ACCEL_FACTOR = 3.0;   // aceleración = vmax * 3 /s  (llega a velocidad máxima en ~0.33 s)
+const float ACCEL_FACTOR = 2.0;   // aceleración suave = vmax * 2 /s (reduce picos de corriente en LM2596S)
 const unsigned long POSE_SAVE_IDLE_MS = 2500;
-const float SMOOTH_TAU = 0.08;    // s: filtro de salida, convierte el trapecio en curva en S
+const float SMOOTH_TAU = 0.12;    // s: filtro de salida más suave (curva en S anti-tirones)
 float slowK = 1.0;                // 1 = velocidad normal; baja si cae el voltaje (protección v2.5)
 
 Servo servos[NUM_SERVOS];
@@ -151,7 +151,7 @@ float vmaxAxis[NUM_SERVOS];      // la aceleración se deriva de esta velocidad 
 int8_t calQ[NUM_SERVOS];         // offset de calibración en cuartos de grado (como en la EEPROM)
 uint8_t limMin[NUM_SERVOS], limMax[NUM_SERVOS];
 int8_t jogDir[NUM_SERVOS];
-float msPerDeg = 15.0;
+float msPerDeg = 22.0;
 
 bool wasMoving = false;
 // Salud: el Nano y los servos comparten los 5 V. Si los servos se sobreexigen, el voltaje cae.
@@ -243,7 +243,7 @@ void armServos() {
     servos[i].writeMicroseconds(us);
     servos[i].attach(servoPin(i), 500, 2500);
     servos[i].writeMicroseconds(us);
-    delay(150);
+    delay(350);  // pausa amplia para que el LM2596S recupere los 5 V entre cada servo (evita RST,4)
   }
 }
 
